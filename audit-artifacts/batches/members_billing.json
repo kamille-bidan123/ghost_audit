@@ -1,0 +1,1230 @@
+{
+  "name": "members_billing",
+  "count": 68,
+  "items": [
+    {
+      "id": "route-0049",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/feedback/:id",
+        "route_path": "/feedback/:id",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 397,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.feedbackMembers.browse)"
+      },
+      "audit_entry": "GET /ghost/api/admin/feedback/:id -> ghost/core/core/server/web/api/endpoints/admin/routes.js:397",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/feedback/:id\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 397\n- Handler summary: mw.authAdminApi, http(api.feedbackMembers.browse)",
+      "report_file": "audit-artifacts/url-audits/0049-get-ghost_api_admin_feedback_id.md"
+    },
+    {
+      "id": "route-0074",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "DELETE",
+        "path": "/ghost/api/admin/members",
+        "route_path": "/members",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 123,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.members.bulkDestroy)"
+      },
+      "audit_entry": "DELETE /ghost/api/admin/members -> ghost/core/core/server/web/api/endpoints/admin/routes.js:123",
+      "suggested_prompt": "请审计这个接口：\n- Method: DELETE\n- URL: /ghost/api/admin/members\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 123\n- Handler summary: mw.authAdminApi, http(api.members.bulkDestroy)",
+      "report_file": "audit-artifacts/url-audits/0074-delete-ghost_api_admin_members.md"
+    },
+    {
+      "id": "route-0075",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/members",
+        "route_path": "/members",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 121,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.members.browse)"
+      },
+      "audit_entry": "GET /ghost/api/admin/members -> ghost/core/core/server/web/api/endpoints/admin/routes.js:121",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/members\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 121\n- Handler summary: mw.authAdminApi, http(api.members.browse)",
+      "report_file": "audit-artifacts/url-audits/0075-get-ghost_api_admin_members.md"
+    },
+    {
+      "id": "route-0076",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "POST",
+        "path": "/ghost/api/admin/members",
+        "route_path": "/members",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 122,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.members.add)"
+      },
+      "audit_entry": "POST /ghost/api/admin/members -> ghost/core/core/server/web/api/endpoints/admin/routes.js:122",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /ghost/api/admin/members\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 122\n- Handler summary: mw.authAdminApi, http(api.members.add)",
+      "report_file": "audit-artifacts/url-audits/0076-post-ghost_api_admin_members.md"
+    },
+    {
+      "id": "route-0077",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "DELETE",
+        "path": "/ghost/api/admin/members/:id",
+        "route_path": "/members/:id",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 148,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.members.destroy)"
+      },
+      "audit_entry": "DELETE /ghost/api/admin/members/:id -> ghost/core/core/server/web/api/endpoints/admin/routes.js:148",
+      "suggested_prompt": "请审计这个接口：\n- Method: DELETE\n- URL: /ghost/api/admin/members/:id\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 148\n- Handler summary: mw.authAdminApi, http(api.members.destroy)",
+      "report_file": "audit-artifacts/url-audits/0077-delete-ghost_api_admin_members_id.md"
+    },
+    {
+      "id": "route-0078",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/members/:id",
+        "route_path": "/members/:id",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 146,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.members.read)"
+      },
+      "audit_entry": "GET /ghost/api/admin/members/:id -> ghost/core/core/server/web/api/endpoints/admin/routes.js:146",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/members/:id\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 146\n- Handler summary: mw.authAdminApi, http(api.members.read)",
+      "report_file": "audit-artifacts/url-audits/0078-get-ghost_api_admin_members_id.md"
+    },
+    {
+      "id": "route-0079",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "PUT",
+        "path": "/ghost/api/admin/members/:id",
+        "route_path": "/members/:id",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 147,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.members.edit)"
+      },
+      "audit_entry": "PUT /ghost/api/admin/members/:id -> ghost/core/core/server/web/api/endpoints/admin/routes.js:147",
+      "suggested_prompt": "请审计这个接口：\n- Method: PUT\n- URL: /ghost/api/admin/members/:id\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 147\n- Handler summary: mw.authAdminApi, http(api.members.edit)",
+      "report_file": "audit-artifacts/url-audits/0079-put-ghost_api_admin_members_id.md"
+    },
+    {
+      "id": "route-0080",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "POST",
+        "path": "/ghost/api/admin/members/:id/commenting/disable",
+        "route_path": "/members/:id/commenting/disable",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 157,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.memberCommenting.disable)"
+      },
+      "audit_entry": "POST /ghost/api/admin/members/:id/commenting/disable -> ghost/core/core/server/web/api/endpoints/admin/routes.js:157",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /ghost/api/admin/members/:id/commenting/disable\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 157\n- Handler summary: mw.authAdminApi, http(api.memberCommenting.disable)",
+      "report_file": "audit-artifacts/url-audits/0080-post-ghost_api_admin_members_id_commenting_disable.md"
+    },
+    {
+      "id": "route-0081",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "POST",
+        "path": "/ghost/api/admin/members/:id/commenting/enable",
+        "route_path": "/members/:id/commenting/enable",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 158,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.memberCommenting.enable)"
+      },
+      "audit_entry": "POST /ghost/api/admin/members/:id/commenting/enable -> ghost/core/core/server/web/api/endpoints/admin/routes.js:158",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /ghost/api/admin/members/:id/commenting/enable\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 158\n- Handler summary: mw.authAdminApi, http(api.memberCommenting.enable)",
+      "report_file": "audit-artifacts/url-audits/0081-post-ghost_api_admin_members_id_commenting_enable.md"
+    },
+    {
+      "id": "route-0082",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "DELETE",
+        "path": "/ghost/api/admin/members/:id/sessions",
+        "route_path": "/members/:id/sessions",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 149,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.members.logout)"
+      },
+      "audit_entry": "DELETE /ghost/api/admin/members/:id/sessions -> ghost/core/core/server/web/api/endpoints/admin/routes.js:149",
+      "suggested_prompt": "请审计这个接口：\n- Method: DELETE\n- URL: /ghost/api/admin/members/:id/sessions\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 149\n- Handler summary: mw.authAdminApi, http(api.members.logout)",
+      "report_file": "audit-artifacts/url-audits/0082-delete-ghost_api_admin_members_id_sessions.md"
+    },
+    {
+      "id": "route-0083",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/members/:id/signin_urls",
+        "route_path": "/members/:id/signin_urls",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 155,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.memberSigninUrls.read)"
+      },
+      "audit_entry": "GET /ghost/api/admin/members/:id/signin_urls -> ghost/core/core/server/web/api/endpoints/admin/routes.js:155",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/members/:id/signin_urls\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 155\n- Handler summary: mw.authAdminApi, http(api.memberSigninUrls.read)",
+      "report_file": "audit-artifacts/url-audits/0083-get-ghost_api_admin_members_id_signin_urls.md"
+    },
+    {
+      "id": "route-0084",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "POST",
+        "path": "/ghost/api/admin/members/:id/subscriptions",
+        "route_path": "/members/:id/subscriptions/",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 152,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.members.createSubscription)"
+      },
+      "audit_entry": "POST /ghost/api/admin/members/:id/subscriptions -> ghost/core/core/server/web/api/endpoints/admin/routes.js:152",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /ghost/api/admin/members/:id/subscriptions\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 152\n- Handler summary: mw.authAdminApi, http(api.members.createSubscription)",
+      "report_file": "audit-artifacts/url-audits/0084-post-ghost_api_admin_members_id_subscriptions.md"
+    },
+    {
+      "id": "route-0085",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "PUT",
+        "path": "/ghost/api/admin/members/:id/subscriptions/:subscription_id",
+        "route_path": "/members/:id/subscriptions/:subscription_id",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 153,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.members.editSubscription)"
+      },
+      "audit_entry": "PUT /ghost/api/admin/members/:id/subscriptions/:subscription_id -> ghost/core/core/server/web/api/endpoints/admin/routes.js:153",
+      "suggested_prompt": "请审计这个接口：\n- Method: PUT\n- URL: /ghost/api/admin/members/:id/subscriptions/:subscription_id\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 153\n- Handler summary: mw.authAdminApi, http(api.members.editSubscription)",
+      "report_file": "audit-artifacts/url-audits/0085-put-ghost_api_admin_members_id_subscriptions_subscription_id.md"
+    },
+    {
+      "id": "route-0086",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "DELETE",
+        "path": "/ghost/api/admin/members/:id/suppression",
+        "route_path": "/members/:id/suppression",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 150,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.members.deleteEmailSuppression)"
+      },
+      "audit_entry": "DELETE /ghost/api/admin/members/:id/suppression -> ghost/core/core/server/web/api/endpoints/admin/routes.js:150",
+      "suggested_prompt": "请审计这个接口：\n- Method: DELETE\n- URL: /ghost/api/admin/members/:id/suppression\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 150\n- Handler summary: mw.authAdminApi, http(api.members.deleteEmailSuppression)",
+      "report_file": "audit-artifacts/url-audits/0086-delete-ghost_api_admin_members_id_suppression.md"
+    },
+    {
+      "id": "route-0087",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "PUT",
+        "path": "/ghost/api/admin/members/bulk",
+        "route_path": "/members/bulk",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 124,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.members.bulkEdit)"
+      },
+      "audit_entry": "PUT /ghost/api/admin/members/bulk -> ghost/core/core/server/web/api/endpoints/admin/routes.js:124",
+      "suggested_prompt": "请审计这个接口：\n- Method: PUT\n- URL: /ghost/api/admin/members/bulk\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 124\n- Handler summary: mw.authAdminApi, http(api.members.bulkEdit)",
+      "report_file": "audit-artifacts/url-audits/0087-put-ghost_api_admin_members_bulk.md"
+    },
+    {
+      "id": "route-0088",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/members/events",
+        "route_path": "/members/events",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 134,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.members.activityFeed)"
+      },
+      "audit_entry": "GET /ghost/api/admin/members/events -> ghost/core/core/server/web/api/endpoints/admin/routes.js:134",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/members/events\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 134\n- Handler summary: mw.authAdminApi, http(api.members.activityFeed)",
+      "report_file": "audit-artifacts/url-audits/0088-get-ghost_api_admin_members_events.md"
+    },
+    {
+      "id": "route-0089",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/members/stats/count",
+        "route_path": "/members/stats/count",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 131,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.members.memberStats)"
+      },
+      "audit_entry": "GET /ghost/api/admin/members/stats/count -> ghost/core/core/server/web/api/endpoints/admin/routes.js:131",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/members/stats/count\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 131\n- Handler summary: mw.authAdminApi, http(api.members.memberStats)",
+      "report_file": "audit-artifacts/url-audits/0089-get-ghost_api_admin_members_stats_count.md"
+    },
+    {
+      "id": "route-0090",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/members/stats/mrr",
+        "route_path": "/members/stats/mrr",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 132,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.members.mrrStats)"
+      },
+      "audit_entry": "GET /ghost/api/admin/members/stats/mrr -> ghost/core/core/server/web/api/endpoints/admin/routes.js:132",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/members/stats/mrr\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 132\n- Handler summary: mw.authAdminApi, http(api.members.mrrStats)",
+      "report_file": "audit-artifacts/url-audits/0090-get-ghost_api_admin_members_stats_mrr.md"
+    },
+    {
+      "id": "route-0091",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/members/stripe_connect",
+        "route_path": "/members/stripe_connect",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 144,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.membersStripeConnect.auth)"
+      },
+      "audit_entry": "GET /ghost/api/admin/members/stripe_connect -> ghost/core/core/server/web/api/endpoints/admin/routes.js:144",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/members/stripe_connect\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 144\n- Handler summary: mw.authAdminApi, http(api.membersStripeConnect.auth)",
+      "report_file": "audit-artifacts/url-audits/0091-get-ghost_api_admin_members_stripe_connect.md"
+    },
+    {
+      "id": "route-0092",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/members/upload",
+        "route_path": "/members/upload",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 136,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.members.exportCSV)"
+      },
+      "audit_entry": "GET /ghost/api/admin/members/upload -> ghost/core/core/server/web/api/endpoints/admin/routes.js:136",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/members/upload\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 136\n- Handler summary: mw.authAdminApi, http(api.members.exportCSV)",
+      "report_file": "audit-artifacts/url-audits/0092-get-ghost_api_admin_members_upload.md"
+    },
+    {
+      "id": "route-0093",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "POST",
+        "path": "/ghost/api/admin/members/upload",
+        "route_path": "/members/upload",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 137,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, apiMw.upload.single('membersfile'), apiMw.upload.validation({type: 'members'}), http(api.members.importCSV)"
+      },
+      "audit_entry": "POST /ghost/api/admin/members/upload -> ghost/core/core/server/web/api/endpoints/admin/routes.js:137",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /ghost/api/admin/members/upload\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 137\n- Handler summary: mw.authAdminApi, apiMw.upload.single('membersfile'), apiMw.upload.validation({type: 'members'}), http(api.members.importCSV)",
+      "report_file": "audit-artifacts/url-audits/0093-post-ghost_api_admin_members_upload.md"
+    },
+    {
+      "id": "route-0104",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/offers",
+        "route_path": "/offers",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 126,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.offers.browse)"
+      },
+      "audit_entry": "GET /ghost/api/admin/offers -> ghost/core/core/server/web/api/endpoints/admin/routes.js:126",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/offers\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 126\n- Handler summary: mw.authAdminApi, http(api.offers.browse)",
+      "report_file": "audit-artifacts/url-audits/0104-get-ghost_api_admin_offers.md"
+    },
+    {
+      "id": "route-0105",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "POST",
+        "path": "/ghost/api/admin/offers",
+        "route_path": "/offers",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 127,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.offers.add)"
+      },
+      "audit_entry": "POST /ghost/api/admin/offers -> ghost/core/core/server/web/api/endpoints/admin/routes.js:127",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /ghost/api/admin/offers\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 127\n- Handler summary: mw.authAdminApi, http(api.offers.add)",
+      "report_file": "audit-artifacts/url-audits/0105-post-ghost_api_admin_offers.md"
+    },
+    {
+      "id": "route-0106",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/offers/:id",
+        "route_path": "/offers/:id",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 128,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.offers.read)"
+      },
+      "audit_entry": "GET /ghost/api/admin/offers/:id -> ghost/core/core/server/web/api/endpoints/admin/routes.js:128",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/offers/:id\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 128\n- Handler summary: mw.authAdminApi, http(api.offers.read)",
+      "report_file": "audit-artifacts/url-audits/0106-get-ghost_api_admin_offers_id.md"
+    },
+    {
+      "id": "route-0107",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "PUT",
+        "path": "/ghost/api/admin/offers/:id",
+        "route_path": "/offers/:id",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 129,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.offers.edit)"
+      },
+      "audit_entry": "PUT /ghost/api/admin/offers/:id -> ghost/core/core/server/web/api/endpoints/admin/routes.js:129",
+      "suggested_prompt": "请审计这个接口：\n- Method: PUT\n- URL: /ghost/api/admin/offers/:id\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 129\n- Handler summary: mw.authAdminApi, http(api.offers.edit)",
+      "report_file": "audit-artifacts/url-audits/0107-put-ghost_api_admin_offers_id.md"
+    },
+    {
+      "id": "route-0149",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "DELETE",
+        "path": "/ghost/api/admin/settings/stripe/connect",
+        "route_path": "/settings/stripe/connect",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 90,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.settings.disconnectStripeConnectIntegration)"
+      },
+      "audit_entry": "DELETE /ghost/api/admin/settings/stripe/connect -> ghost/core/core/server/web/api/endpoints/admin/routes.js:90",
+      "suggested_prompt": "请审计这个接口：\n- Method: DELETE\n- URL: /ghost/api/admin/settings/stripe/connect\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 90\n- Handler summary: mw.authAdminApi, http(api.settings.disconnectStripeConnectIntegration)",
+      "report_file": "audit-artifacts/url-audits/0149-delete-ghost_api_admin_settings_stripe_connect.md"
+    },
+    {
+      "id": "route-0172",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/stats/subscriptions",
+        "route_path": "/stats/subscriptions",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 163,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.stats.subscriptions)"
+      },
+      "audit_entry": "GET /ghost/api/admin/stats/subscriptions -> ghost/core/core/server/web/api/endpoints/admin/routes.js:163",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/stats/subscriptions\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 163\n- Handler summary: mw.authAdminApi, http(api.stats.subscriptions)",
+      "report_file": "audit-artifacts/url-audits/0172-get-ghost_api_admin_stats_subscriptions.md"
+    },
+    {
+      "id": "route-0190",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/tiers",
+        "route_path": "/tiers",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 115,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.tiers.browse)"
+      },
+      "audit_entry": "GET /ghost/api/admin/tiers -> ghost/core/core/server/web/api/endpoints/admin/routes.js:115",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/tiers\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 115\n- Handler summary: mw.authAdminApi, http(api.tiers.browse)",
+      "report_file": "audit-artifacts/url-audits/0190-get-ghost_api_admin_tiers.md"
+    },
+    {
+      "id": "route-0191",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "POST",
+        "path": "/ghost/api/admin/tiers",
+        "route_path": "/tiers",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 116,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.tiers.add)"
+      },
+      "audit_entry": "POST /ghost/api/admin/tiers -> ghost/core/core/server/web/api/endpoints/admin/routes.js:116",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /ghost/api/admin/tiers\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 116\n- Handler summary: mw.authAdminApi, http(api.tiers.add)",
+      "report_file": "audit-artifacts/url-audits/0191-post-ghost_api_admin_tiers.md"
+    },
+    {
+      "id": "route-0192",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/tiers/:id",
+        "route_path": "/tiers/:id",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 117,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.tiers.read)"
+      },
+      "audit_entry": "GET /ghost/api/admin/tiers/:id -> ghost/core/core/server/web/api/endpoints/admin/routes.js:117",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/tiers/:id\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 117\n- Handler summary: mw.authAdminApi, http(api.tiers.read)",
+      "report_file": "audit-artifacts/url-audits/0192-get-ghost_api_admin_tiers_id.md"
+    },
+    {
+      "id": "route-0193",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "PUT",
+        "path": "/ghost/api/admin/tiers/:id",
+        "route_path": "/tiers/:id",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 118,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.tiers.edit)"
+      },
+      "audit_entry": "PUT /ghost/api/admin/tiers/:id -> ghost/core/core/server/web/api/endpoints/admin/routes.js:118",
+      "suggested_prompt": "请审计这个接口：\n- Method: PUT\n- URL: /ghost/api/admin/tiers/:id\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 118\n- Handler summary: mw.authAdminApi, http(api.tiers.edit)",
+      "report_file": "audit-artifacts/url-audits/0193-put-ghost_api_admin_tiers_id.md"
+    },
+    {
+      "id": "route-0213",
+      "status": "pending",
+      "route": {
+        "group": "content_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/content/offers/:id",
+        "route_path": "/offers/:id",
+        "file": "ghost/core/core/server/web/api/endpoints/content/routes.js",
+        "line": 42,
+        "router_var": "router",
+        "handler_summary": "mw.authenticatePublic, http(api.offersPublic.read)"
+      },
+      "audit_entry": "GET /ghost/api/content/offers/:id -> ghost/core/core/server/web/api/endpoints/content/routes.js:42",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/content/offers/:id\n- File: ghost/core/core/server/web/api/endpoints/content/routes.js\n- Line: 42\n- Handler summary: mw.authenticatePublic, http(api.offersPublic.read)",
+      "report_file": "audit-artifacts/url-audits/0213-get-ghost_api_content_offers_id.md"
+    },
+    {
+      "id": "route-0228",
+      "status": "pending",
+      "route": {
+        "group": "content_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/content/tiers",
+        "route_path": "/tiers",
+        "file": "ghost/core/core/server/web/api/endpoints/content/routes.js",
+        "line": 41,
+        "router_var": "router",
+        "handler_summary": "mw.authenticatePublic, http(api.tiersPublic.browse)"
+      },
+      "audit_entry": "GET /ghost/api/content/tiers -> ghost/core/core/server/web/api/endpoints/content/routes.js:41",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/content/tiers\n- File: ghost/core/core/server/web/api/endpoints/content/routes.js\n- Line: 41\n- Handler summary: mw.authenticatePublic, http(api.tiersPublic.browse)",
+      "report_file": "audit-artifacts/url-audits/0228-get-ghost_api_content_tiers.md"
+    },
+    {
+      "id": "route-0234",
+      "status": "pending",
+      "route": {
+        "group": "announcement",
+        "category": "api",
+        "method": "GET",
+        "path": "/members/api/announcement",
+        "route_path": "/",
+        "file": "ghost/core/core/server/web/announcement/routes.js",
+        "line": 15,
+        "router_var": "router",
+        "handler_summary": "http(api.announcements.browse)"
+      },
+      "audit_entry": "GET /members/api/announcement -> ghost/core/core/server/web/announcement/routes.js:15",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /members/api/announcement\n- File: ghost/core/core/server/web/announcement/routes.js\n- Line: 15\n- Handler summary: http(api.announcements.browse)",
+      "report_file": "audit-artifacts/url-audits/0234-get-members_api_announcement.md"
+    },
+    {
+      "id": "route-0235",
+      "status": "pending",
+      "route": {
+        "group": "comments",
+        "category": "api",
+        "method": "GET",
+        "path": "/members/api/comments",
+        "route_path": "/",
+        "file": "ghost/core/core/server/web/comments/routes.js",
+        "line": 49,
+        "router_var": "router",
+        "handler_summary": "http(api.commentsMembers.browse)"
+      },
+      "audit_entry": "GET /members/api/comments -> ghost/core/core/server/web/comments/routes.js:49",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /members/api/comments\n- File: ghost/core/core/server/web/comments/routes.js\n- Line: 49\n- Handler summary: http(api.commentsMembers.browse)",
+      "report_file": "audit-artifacts/url-audits/0235-get-members_api_comments.md"
+    },
+    {
+      "id": "route-0236",
+      "status": "pending",
+      "route": {
+        "group": "comments",
+        "category": "api",
+        "method": "POST",
+        "path": "/members/api/comments",
+        "route_path": "/",
+        "file": "ghost/core/core/server/web/comments/routes.js",
+        "line": 55,
+        "router_var": "router",
+        "handler_summary": "checkMemberCommenting, http(api.commentsMembers.add)"
+      },
+      "audit_entry": "POST /members/api/comments -> ghost/core/core/server/web/comments/routes.js:55",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /members/api/comments\n- File: ghost/core/core/server/web/comments/routes.js\n- Line: 55\n- Handler summary: checkMemberCommenting, http(api.commentsMembers.add)",
+      "report_file": "audit-artifacts/url-audits/0236-post-members_api_comments.md"
+    },
+    {
+      "id": "route-0237",
+      "status": "pending",
+      "route": {
+        "group": "comments",
+        "category": "api",
+        "method": "DELETE",
+        "path": "/members/api/comments/:id",
+        "route_path": "/:id",
+        "file": "ghost/core/core/server/web/comments/routes.js",
+        "line": 57,
+        "router_var": "router",
+        "handler_summary": "checkMemberCommenting, http(api.commentsMembers.destroy)"
+      },
+      "audit_entry": "DELETE /members/api/comments/:id -> ghost/core/core/server/web/comments/routes.js:57",
+      "suggested_prompt": "请审计这个接口：\n- Method: DELETE\n- URL: /members/api/comments/:id\n- File: ghost/core/core/server/web/comments/routes.js\n- Line: 57\n- Handler summary: checkMemberCommenting, http(api.commentsMembers.destroy)",
+      "report_file": "audit-artifacts/url-audits/0237-delete-members_api_comments_id.md"
+    },
+    {
+      "id": "route-0238",
+      "status": "pending",
+      "route": {
+        "group": "comments",
+        "category": "api",
+        "method": "GET",
+        "path": "/members/api/comments/:id",
+        "route_path": "/:id",
+        "file": "ghost/core/core/server/web/comments/routes.js",
+        "line": 51,
+        "router_var": "router",
+        "handler_summary": "http(api.commentsMembers.read)"
+      },
+      "audit_entry": "GET /members/api/comments/:id -> ghost/core/core/server/web/comments/routes.js:51",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /members/api/comments/:id\n- File: ghost/core/core/server/web/comments/routes.js\n- Line: 51\n- Handler summary: http(api.commentsMembers.read)",
+      "report_file": "audit-artifacts/url-audits/0238-get-members_api_comments_id.md"
+    },
+    {
+      "id": "route-0239",
+      "status": "pending",
+      "route": {
+        "group": "comments",
+        "category": "api",
+        "method": "PUT",
+        "path": "/members/api/comments/:id",
+        "route_path": "/:id",
+        "file": "ghost/core/core/server/web/comments/routes.js",
+        "line": 56,
+        "router_var": "router",
+        "handler_summary": "checkMemberCommenting, http(api.commentsMembers.edit)"
+      },
+      "audit_entry": "PUT /members/api/comments/:id -> ghost/core/core/server/web/comments/routes.js:56",
+      "suggested_prompt": "请审计这个接口：\n- Method: PUT\n- URL: /members/api/comments/:id\n- File: ghost/core/core/server/web/comments/routes.js\n- Line: 56\n- Handler summary: checkMemberCommenting, http(api.commentsMembers.edit)",
+      "report_file": "audit-artifacts/url-audits/0239-put-members_api_comments_id.md"
+    },
+    {
+      "id": "route-0240",
+      "status": "pending",
+      "route": {
+        "group": "comments",
+        "category": "api",
+        "method": "DELETE",
+        "path": "/members/api/comments/:id/like",
+        "route_path": "/:id/like",
+        "file": "ghost/core/core/server/web/comments/routes.js",
+        "line": 59,
+        "router_var": "router",
+        "handler_summary": "checkMemberCommenting, http(api.commentsMembers.unlike)"
+      },
+      "audit_entry": "DELETE /members/api/comments/:id/like -> ghost/core/core/server/web/comments/routes.js:59",
+      "suggested_prompt": "请审计这个接口：\n- Method: DELETE\n- URL: /members/api/comments/:id/like\n- File: ghost/core/core/server/web/comments/routes.js\n- Line: 59\n- Handler summary: checkMemberCommenting, http(api.commentsMembers.unlike)",
+      "report_file": "audit-artifacts/url-audits/0240-delete-members_api_comments_id_like.md"
+    },
+    {
+      "id": "route-0241",
+      "status": "pending",
+      "route": {
+        "group": "comments",
+        "category": "api",
+        "method": "POST",
+        "path": "/members/api/comments/:id/like",
+        "route_path": "/:id/like",
+        "file": "ghost/core/core/server/web/comments/routes.js",
+        "line": 58,
+        "router_var": "router",
+        "handler_summary": "checkMemberCommenting, http(api.commentsMembers.like)"
+      },
+      "audit_entry": "POST /members/api/comments/:id/like -> ghost/core/core/server/web/comments/routes.js:58",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /members/api/comments/:id/like\n- File: ghost/core/core/server/web/comments/routes.js\n- Line: 58\n- Handler summary: checkMemberCommenting, http(api.commentsMembers.like)",
+      "report_file": "audit-artifacts/url-audits/0241-post-members_api_comments_id_like.md"
+    },
+    {
+      "id": "route-0242",
+      "status": "pending",
+      "route": {
+        "group": "comments",
+        "category": "api",
+        "method": "GET",
+        "path": "/members/api/comments/:id/replies",
+        "route_path": "/:id/replies",
+        "file": "ghost/core/core/server/web/comments/routes.js",
+        "line": 52,
+        "router_var": "router",
+        "handler_summary": "http(api.commentsMembers.replies)"
+      },
+      "audit_entry": "GET /members/api/comments/:id/replies -> ghost/core/core/server/web/comments/routes.js:52",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /members/api/comments/:id/replies\n- File: ghost/core/core/server/web/comments/routes.js\n- Line: 52\n- Handler summary: http(api.commentsMembers.replies)",
+      "report_file": "audit-artifacts/url-audits/0242-get-members_api_comments_id_replies.md"
+    },
+    {
+      "id": "route-0243",
+      "status": "pending",
+      "route": {
+        "group": "comments",
+        "category": "api",
+        "method": "POST",
+        "path": "/members/api/comments/:id/report",
+        "route_path": "/:id/report",
+        "file": "ghost/core/core/server/web/comments/routes.js",
+        "line": 62,
+        "router_var": "router",
+        "handler_summary": "http(api.commentsMembers.report)"
+      },
+      "audit_entry": "POST /members/api/comments/:id/report -> ghost/core/core/server/web/comments/routes.js:62",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /members/api/comments/:id/report\n- File: ghost/core/core/server/web/comments/routes.js\n- Line: 62\n- Handler summary: http(api.commentsMembers.report)",
+      "report_file": "audit-artifacts/url-audits/0243-post-members_api_comments_id_report.md"
+    },
+    {
+      "id": "route-0244",
+      "status": "pending",
+      "route": {
+        "group": "comments",
+        "category": "api",
+        "method": "GET",
+        "path": "/members/api/comments/counts",
+        "route_path": "/counts",
+        "file": "ghost/core/core/server/web/comments/routes.js",
+        "line": 41,
+        "router_var": "router",
+        "handler_summary": "countsCache, http(api.commentsMembers.counts)"
+      },
+      "audit_entry": "GET /members/api/comments/counts -> ghost/core/core/server/web/comments/routes.js:41",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /members/api/comments/counts\n- File: ghost/core/core/server/web/comments/routes.js\n- Line: 41\n- Handler summary: countsCache, http(api.commentsMembers.counts)",
+      "report_file": "audit-artifacts/url-audits/0244-get-members_api_comments_counts.md"
+    },
+    {
+      "id": "route-0245",
+      "status": "pending",
+      "route": {
+        "group": "comments",
+        "category": "api",
+        "method": "GET",
+        "path": "/members/api/comments/post/:post_id",
+        "route_path": "/post/:post_id",
+        "file": "ghost/core/core/server/web/comments/routes.js",
+        "line": 50,
+        "router_var": "router",
+        "handler_summary": "http(api.commentsMembers.browse)"
+      },
+      "audit_entry": "GET /members/api/comments/post/:post_id -> ghost/core/core/server/web/comments/routes.js:50",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /members/api/comments/post/:post_id\n- File: ghost/core/core/server/web/comments/routes.js\n- Line: 50\n- Handler summary: http(api.commentsMembers.browse)",
+      "report_file": "audit-artifacts/url-audits/0245-get-members_api_comments_post_post_id.md"
+    },
+    {
+      "id": "route-0246",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "POST",
+        "path": "/members/api/create-stripe-billing-portal-session",
+        "route_path": "/api/create-stripe-billing-portal-session",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 110,
+        "router_var": "membersApp",
+        "handler_summary": "function lazyCreateBillingPortalSessionMw(req, res, next) { return membersService.api.middleware.createBillingPortalSession(req, res, next"
+      },
+      "audit_entry": "POST /members/api/create-stripe-billing-portal-session -> ghost/core/core/server/web/members/app.js:110",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /members/api/create-stripe-billing-portal-session\n- File: ghost/core/core/server/web/members/app.js\n- Line: 110\n- Handler summary: function lazyCreateBillingPortalSessionMw(req, res, next) { return membersService.api.middleware.createBillingPortalSession(req, res, next",
+      "report_file": "audit-artifacts/url-audits/0246-post-members_api_create-stripe-billing-portal-session.md"
+    },
+    {
+      "id": "route-0247",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "POST",
+        "path": "/members/api/create-stripe-checkout-session",
+        "route_path": "/api/create-stripe-checkout-session",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 104,
+        "router_var": "membersApp",
+        "handler_summary": "function lazyCreateCheckoutSessionMw(req, res, next) { return membersService.api.middleware.createCheckoutSession(req, res, next"
+      },
+      "audit_entry": "POST /members/api/create-stripe-checkout-session -> ghost/core/core/server/web/members/app.js:104",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /members/api/create-stripe-checkout-session\n- File: ghost/core/core/server/web/members/app.js\n- Line: 104\n- Handler summary: function lazyCreateCheckoutSessionMw(req, res, next) { return membersService.api.middleware.createCheckoutSession(req, res, next",
+      "report_file": "audit-artifacts/url-audits/0247-post-members_api_create-stripe-checkout-session.md"
+    },
+    {
+      "id": "route-0248",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "POST",
+        "path": "/members/api/create-stripe-update-session",
+        "route_path": "/api/create-stripe-update-session",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 107,
+        "router_var": "membersApp",
+        "handler_summary": "function lazyCreateCheckoutSetupSessionMw(req, res, next) { return membersService.api.middleware.createCheckoutSetupSession(req, res, next"
+      },
+      "audit_entry": "POST /members/api/create-stripe-update-session -> ghost/core/core/server/web/members/app.js:107",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /members/api/create-stripe-update-session\n- File: ghost/core/core/server/web/members/app.js\n- Line: 107\n- Handler summary: function lazyCreateCheckoutSetupSessionMw(req, res, next) { return membersService.api.middleware.createCheckoutSetupSession(req, res, next",
+      "report_file": "audit-artifacts/url-audits/0248-post-members_api_create-stripe-update-session.md"
+    },
+    {
+      "id": "route-0249",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "POST",
+        "path": "/members/api/feedback",
+        "route_path": "/api/feedback",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 124,
+        "router_var": "membersApp",
+        "handler_summary": "labs.enabledMiddleware('audienceFeedback'), bodyParser.json({limit: '50mb'}), middleware.loadMemberSession, middleware.authMemberByUuid, http(api.feedbackMembers.add)"
+      },
+      "audit_entry": "POST /members/api/feedback -> ghost/core/core/server/web/members/app.js:124",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /members/api/feedback\n- File: ghost/core/core/server/web/members/app.js\n- Line: 124\n- Handler summary: labs.enabledMiddleware('audienceFeedback'), bodyParser.json({limit: '50mb'}), middleware.loadMemberSession, middleware.authMemberByUuid, http(api.feedbackMembers.add)",
+      "report_file": "audit-artifacts/url-audits/0249-post-members_api_feedback.md"
+    },
+    {
+      "id": "route-0250",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "GET",
+        "path": "/members/api/integrity-token",
+        "route_path": "/api/integrity-token",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 78,
+        "router_var": "membersApp",
+        "handler_summary": "middleware.createIntegrityToken"
+      },
+      "audit_entry": "GET /members/api/integrity-token -> ghost/core/core/server/web/members/app.js:78",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /members/api/integrity-token\n- File: ghost/core/core/server/web/members/app.js\n- Line: 78\n- Handler summary: middleware.createIntegrityToken",
+      "report_file": "audit-artifacts/url-audits/0250-get-members_api_integrity-token.md"
+    },
+    {
+      "id": "route-0251",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "GET",
+        "path": "/members/api/member",
+        "route_path": "/api/member",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 58,
+        "router_var": "membersApp",
+        "handler_summary": "middleware.loadMemberSession, middleware.accessInfoSession, middleware.getMemberData"
+      },
+      "audit_entry": "GET /members/api/member -> ghost/core/core/server/web/members/app.js:58",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /members/api/member\n- File: ghost/core/core/server/web/members/app.js\n- Line: 58\n- Handler summary: middleware.loadMemberSession, middleware.accessInfoSession, middleware.getMemberData",
+      "report_file": "audit-artifacts/url-audits/0251-get-members_api_member.md"
+    },
+    {
+      "id": "route-0252",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "GET",
+        "path": "/members/api/member",
+        "route_path": "/api/member",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 60,
+        "router_var": "membersApp",
+        "handler_summary": "middleware.getMemberData"
+      },
+      "audit_entry": "GET /members/api/member -> ghost/core/core/server/web/members/app.js:60",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /members/api/member\n- File: ghost/core/core/server/web/members/app.js\n- Line: 60\n- Handler summary: middleware.getMemberData",
+      "report_file": "audit-artifacts/url-audits/0252-get-members_api_member.md"
+    },
+    {
+      "id": "route-0253",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "PUT",
+        "path": "/members/api/member",
+        "route_path": "/api/member",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 63,
+        "router_var": "membersApp",
+        "handler_summary": "bodyParser.json({limit: '50mb'}), middleware.updateMemberData"
+      },
+      "audit_entry": "PUT /members/api/member -> ghost/core/core/server/web/members/app.js:63",
+      "suggested_prompt": "请审计这个接口：\n- Method: PUT\n- URL: /members/api/member\n- File: ghost/core/core/server/web/members/app.js\n- Line: 63\n- Handler summary: bodyParser.json({limit: '50mb'}), middleware.updateMemberData",
+      "report_file": "audit-artifacts/url-audits/0253-put-members_api_member.md"
+    },
+    {
+      "id": "route-0254",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "POST",
+        "path": "/members/api/member/email",
+        "route_path": "/api/member/email",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 64,
+        "router_var": "membersApp",
+        "handler_summary": "bodyParser.json({limit: '50mb'}), (req, res, next) => membersService.api.middleware.updateEmailAddress(req, res, next)"
+      },
+      "audit_entry": "POST /members/api/member/email -> ghost/core/core/server/web/members/app.js:64",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /members/api/member/email\n- File: ghost/core/core/server/web/members/app.js\n- Line: 64\n- Handler summary: bodyParser.json({limit: '50mb'}), (req, res, next) => membersService.api.middleware.updateEmailAddress(req, res, next)",
+      "report_file": "audit-artifacts/url-audits/0254-post-members_api_member_email.md"
+    },
+    {
+      "id": "route-0255",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "GET",
+        "path": "/members/api/member/newsletters",
+        "route_path": "/api/member/newsletters",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 44,
+        "router_var": "membersApp",
+        "handler_summary": "middleware.authMemberByUuid, middleware.getMemberNewsletters"
+      },
+      "audit_entry": "GET /members/api/member/newsletters -> ghost/core/core/server/web/members/app.js:44",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /members/api/member/newsletters\n- File: ghost/core/core/server/web/members/app.js\n- Line: 44\n- Handler summary: middleware.authMemberByUuid, middleware.getMemberNewsletters",
+      "report_file": "audit-artifacts/url-audits/0255-get-members_api_member_newsletters.md"
+    },
+    {
+      "id": "route-0256",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "PUT",
+        "path": "/members/api/member/newsletters",
+        "route_path": "/api/member/newsletters",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 48,
+        "router_var": "membersApp",
+        "handler_summary": "bodyParser.json({limit: '50mb'}), middleware.authMemberByUuid, middleware.updateMemberNewsletters"
+      },
+      "audit_entry": "PUT /members/api/member/newsletters -> ghost/core/core/server/web/members/app.js:48",
+      "suggested_prompt": "请审计这个接口：\n- Method: PUT\n- URL: /members/api/member/newsletters\n- File: ghost/core/core/server/web/members/app.js\n- Line: 48\n- Handler summary: bodyParser.json({limit: '50mb'}), middleware.authMemberByUuid, middleware.updateMemberNewsletters",
+      "report_file": "audit-artifacts/url-audits/0256-put-members_api_member_newsletters.md"
+    },
+    {
+      "id": "route-0257",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "POST",
+        "path": "/members/api/member/offers",
+        "route_path": "/api/member/offers",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 67,
+        "router_var": "membersApp",
+        "handler_summary": "bodyParser.json(), function lazyGetMemberOffersMw(req, res, next) { return membersService.api.middleware.getMemberOffers(req, res, next"
+      },
+      "audit_entry": "POST /members/api/member/offers -> ghost/core/core/server/web/members/app.js:67",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /members/api/member/offers\n- File: ghost/core/core/server/web/members/app.js\n- Line: 67\n- Handler summary: bodyParser.json(), function lazyGetMemberOffersMw(req, res, next) { return membersService.api.middleware.getMemberOffers(req, res, next",
+      "report_file": "audit-artifacts/url-audits/0257-post-members_api_member_offers.md"
+    },
+    {
+      "id": "route-0258",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "DELETE",
+        "path": "/members/api/member/suppression",
+        "route_path": "/api/member/suppression",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 72,
+        "router_var": "membersApp",
+        "handler_summary": "middleware.deleteSuppression"
+      },
+      "audit_entry": "DELETE /members/api/member/suppression -> ghost/core/core/server/web/members/app.js:72",
+      "suggested_prompt": "请审计这个接口：\n- Method: DELETE\n- URL: /members/api/member/suppression\n- File: ghost/core/core/server/web/members/app.js\n- Line: 72\n- Handler summary: middleware.deleteSuppression",
+      "report_file": "audit-artifacts/url-audits/0258-delete-members_api_member_suppression.md"
+    },
+    {
+      "id": "route-0259",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "POST",
+        "path": "/members/api/recommendations/:id/clicked",
+        "route_path": "/api/recommendations/:id/clicked",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 142,
+        "router_var": "membersApp",
+        "handler_summary": "middleware.loadMemberSession, http(api.recommendationsPublic.trackClicked)"
+      },
+      "audit_entry": "POST /members/api/recommendations/:id/clicked -> ghost/core/core/server/web/members/app.js:142",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /members/api/recommendations/:id/clicked\n- File: ghost/core/core/server/web/members/app.js\n- Line: 142\n- Handler summary: middleware.loadMemberSession, http(api.recommendationsPublic.trackClicked)",
+      "report_file": "audit-artifacts/url-audits/0259-post-members_api_recommendations_id_clicked.md"
+    },
+    {
+      "id": "route-0260",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "POST",
+        "path": "/members/api/recommendations/:id/subscribed",
+        "route_path": "/api/recommendations/:id/subscribed",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 149,
+        "router_var": "membersApp",
+        "handler_summary": "middleware.loadMemberSession, http(api.recommendationsPublic.trackSubscribed)"
+      },
+      "audit_entry": "POST /members/api/recommendations/:id/subscribed -> ghost/core/core/server/web/members/app.js:149",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /members/api/recommendations/:id/subscribed\n- File: ghost/core/core/server/web/members/app.js\n- Line: 149\n- Handler summary: middleware.loadMemberSession, http(api.recommendationsPublic.trackSubscribed)",
+      "report_file": "audit-artifacts/url-audits/0260-post-members_api_recommendations_id_subscribed.md"
+    },
+    {
+      "id": "route-0261",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "POST",
+        "path": "/members/api/send-magic-link",
+        "route_path": "/api/send-magic-link",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 80,
+        "router_var": "membersApp",
+        "handler_summary": "bodyParser.json(), middleware.verifyIntegrityToken, // Prevent brute forcing email addresses (user enumeration) shared.middleware.brute.membersAuthEnumeration, // Prevent brute forcing passwords for the same email address shared.middleware.brute.membersAuth, // NOTE: this is wrapped in a function to ensure we always go via the getter function lazySendMagicLinkMw(req, res, next) { return membersService.api.middleware.sendMagicLink(req, res, next"
+      },
+      "audit_entry": "POST /members/api/send-magic-link -> ghost/core/core/server/web/members/app.js:80",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /members/api/send-magic-link\n- File: ghost/core/core/server/web/members/app.js\n- Line: 80\n- Handler summary: bodyParser.json(), middleware.verifyIntegrityToken, // Prevent brute forcing email addresses (user enumeration) shared.middleware.brute.membersAuthEnumeration, // Prevent brute forcing passwords for the same email address shared.middleware.brute.membersAuth, // NOTE: this is wrapped in a function to ensure we always go via the getter function lazySendMagicLinkMw(req, res, next) { return membersService.api.middleware.sendMagicLink(req, res, next",
+      "report_file": "audit-artifacts/url-audits/0261-post-members_api_send-magic-link.md"
+    },
+    {
+      "id": "route-0262",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "DELETE",
+        "path": "/members/api/session",
+        "route_path": "/api/session",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 76,
+        "router_var": "membersApp",
+        "handler_summary": "bodyParser.json({limit: '5mb'}), middleware.deleteSession"
+      },
+      "audit_entry": "DELETE /members/api/session -> ghost/core/core/server/web/members/app.js:76",
+      "suggested_prompt": "请审计这个接口：\n- Method: DELETE\n- URL: /members/api/session\n- File: ghost/core/core/server/web/members/app.js\n- Line: 76\n- Handler summary: bodyParser.json({limit: '5mb'}), middleware.deleteSession",
+      "report_file": "audit-artifacts/url-audits/0262-delete-members_api_session.md"
+    },
+    {
+      "id": "route-0263",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "GET",
+        "path": "/members/api/session",
+        "route_path": "/api/session",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 75,
+        "router_var": "membersApp",
+        "handler_summary": "middleware.getIdentityToken"
+      },
+      "audit_entry": "GET /members/api/session -> ghost/core/core/server/web/members/app.js:75",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /members/api/session\n- File: ghost/core/core/server/web/members/app.js\n- Line: 75\n- Handler summary: middleware.getIdentityToken",
+      "report_file": "audit-artifacts/url-audits/0263-get-members_api_session.md"
+    },
+    {
+      "id": "route-0264",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "GET",
+        "path": "/members/api/site",
+        "route_path": "/api/site",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 160,
+        "router_var": "membersApp",
+        "handler_summary": "http(api.site.read)"
+      },
+      "audit_entry": "GET /members/api/site -> ghost/core/core/server/web/members/app.js:160",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /members/api/site\n- File: ghost/core/core/server/web/members/app.js\n- Line: 160\n- Handler summary: http(api.site.read)",
+      "report_file": "audit-artifacts/url-audits/0264-get-members_api_site.md"
+    },
+    {
+      "id": "route-0265",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "PUT",
+        "path": "/members/api/subscriptions/:id",
+        "route_path": "/api/subscriptions/:id",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 113,
+        "router_var": "membersApp",
+        "handler_summary": "function lazyUpdateSubscriptionMw(req, res, next) { return membersService.api.middleware.updateSubscription(req, res, next"
+      },
+      "audit_entry": "PUT /members/api/subscriptions/:id -> ghost/core/core/server/web/members/app.js:113",
+      "suggested_prompt": "请审计这个接口：\n- Method: PUT\n- URL: /members/api/subscriptions/:id\n- File: ghost/core/core/server/web/members/app.js\n- Line: 113\n- Handler summary: function lazyUpdateSubscriptionMw(req, res, next) { return membersService.api.middleware.updateSubscription(req, res, next",
+      "report_file": "audit-artifacts/url-audits/0265-put-members_api_subscriptions_id.md"
+    },
+    {
+      "id": "route-0266",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "POST",
+        "path": "/members/api/subscriptions/:id/apply-offer",
+        "route_path": "/api/subscriptions/:id/apply-offer",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 116,
+        "router_var": "membersApp",
+        "handler_summary": "function lazyApplyOfferMw(req, res, next) { return membersService.api.middleware.applyOfferToSubscription(req, res, next"
+      },
+      "audit_entry": "POST /members/api/subscriptions/:id/apply-offer -> ghost/core/core/server/web/members/app.js:116",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /members/api/subscriptions/:id/apply-offer\n- File: ghost/core/core/server/web/members/app.js\n- Line: 116\n- Handler summary: function lazyApplyOfferMw(req, res, next) { return membersService.api.middleware.applyOfferToSubscription(req, res, next",
+      "report_file": "audit-artifacts/url-audits/0266-post-members_api_subscriptions_id_apply-offer.md"
+    },
+    {
+      "id": "route-0267",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "POST",
+        "path": "/members/api/verify-otc",
+        "route_path": "/api/verify-otc",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 93,
+        "router_var": "membersApp",
+        "handler_summary": "bodyParser.json(), middleware.verifyIntegrityToken, shared.middleware.brute.otcVerificationEnumeration, shared.middleware.brute.otcVerification, // NOTE: this is wrapped in a function to ensure we always go via the getter function lazyVerifyOTCMw(req, res, next) { return membersService.api.middleware.verifyOTC(req, res, next"
+      },
+      "audit_entry": "POST /members/api/verify-otc -> ghost/core/core/server/web/members/app.js:93",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /members/api/verify-otc\n- File: ghost/core/core/server/web/members/app.js\n- Line: 93\n- Handler summary: bodyParser.json(), middleware.verifyIntegrityToken, shared.middleware.brute.otcVerificationEnumeration, shared.middleware.brute.otcVerification, // NOTE: this is wrapped in a function to ensure we always go via the getter function lazyVerifyOTCMw(req, res, next) { return membersService.api.middleware.verifyOTC(req, res, next",
+      "report_file": "audit-artifacts/url-audits/0267-post-members_api_verify-otc.md"
+    },
+    {
+      "id": "route-0268",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "POST",
+        "path": "/members/webhooks/stripe",
+        "route_path": "/webhooks/stripe",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 38,
+        "router_var": "membersApp",
+        "handler_summary": "bodyParser.raw({type: 'application/json'}), stripeService.webhookController.handle.bind(stripeService.webhookController)"
+      },
+      "audit_entry": "POST /members/webhooks/stripe -> ghost/core/core/server/web/members/app.js:38",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /members/webhooks/stripe\n- File: ghost/core/core/server/web/members/app.js\n- Line: 38\n- Handler summary: bodyParser.raw({type: 'application/json'}), stripeService.webhookController.handle.bind(stripeService.webhookController)",
+      "report_file": "audit-artifacts/url-audits/0268-post-members_webhooks_stripe.md"
+    }
+  ]
+}

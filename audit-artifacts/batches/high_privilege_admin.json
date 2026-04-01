@@ -1,0 +1,366 @@
+{
+  "name": "high_privilege_admin",
+  "count": 20,
+  "items": [
+    {
+      "id": "route-0005",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/actions",
+        "route_path": "/actions",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 348,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.actions.browse)"
+      },
+      "audit_entry": "GET /ghost/api/admin/actions -> ghost/core/core/server/web/api/endpoints/admin/routes.js:348",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/actions\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 348\n- Handler summary: mw.authAdminApi, http(api.actions.browse)",
+      "report_file": "audit-artifacts/url-audits/0005-get-ghost_api_admin_actions.md"
+    },
+    {
+      "id": "route-0028",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/config",
+        "route_path": "/config",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 24,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.config.read)"
+      },
+      "audit_entry": "GET /ghost/api/admin/config -> ghost/core/core/server/web/api/endpoints/admin/routes.js:24",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/config\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 24\n- Handler summary: mw.authAdminApi, http(api.config.read)",
+      "report_file": "audit-artifacts/url-audits/0028-get-ghost_api_admin_config.md"
+    },
+    {
+      "id": "route-0029",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/config/featurebase",
+        "route_path": "/config/featurebase",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 25,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.config.featurebase)"
+      },
+      "audit_entry": "GET /ghost/api/admin/config/featurebase -> ghost/core/core/server/web/api/endpoints/admin/routes.js:25",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/config/featurebase\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 25\n- Handler summary: mw.authAdminApi, http(api.config.featurebase)",
+      "report_file": "audit-artifacts/url-audits/0029-get-ghost_api_admin_config_featurebase.md"
+    },
+    {
+      "id": "route-0030",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/custom_theme_settings",
+        "route_path": "/custom_theme_settings",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 373,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.customThemeSettings.browse)"
+      },
+      "audit_entry": "GET /ghost/api/admin/custom_theme_settings -> ghost/core/core/server/web/api/endpoints/admin/routes.js:373",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/custom_theme_settings\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 373\n- Handler summary: mw.authAdminApi, http(api.customThemeSettings.browse)",
+      "report_file": "audit-artifacts/url-audits/0030-get-ghost_api_admin_custom_theme_settings.md"
+    },
+    {
+      "id": "route-0031",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "PUT",
+        "path": "/ghost/api/admin/custom_theme_settings",
+        "route_path": "/custom_theme_settings",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 374,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.customThemeSettings.edit)"
+      },
+      "audit_entry": "PUT /ghost/api/admin/custom_theme_settings -> ghost/core/core/server/web/api/endpoints/admin/routes.js:374",
+      "suggested_prompt": "请审计这个接口：\n- Method: PUT\n- URL: /ghost/api/admin/custom_theme_settings\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 374\n- Handler summary: mw.authAdminApi, http(api.customThemeSettings.edit)",
+      "report_file": "audit-artifacts/url-audits/0031-put-ghost_api_admin_custom_theme_settings.md"
+    },
+    {
+      "id": "route-0051",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/identities",
+        "route_path": "/identities",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 279,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.identities.read)"
+      },
+      "audit_entry": "GET /ghost/api/admin/identities -> ghost/core/core/server/web/api/endpoints/admin/routes.js:279",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/identities\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 279\n- Handler summary: mw.authAdminApi, http(api.identities.read)",
+      "report_file": "audit-artifacts/url-audits/0051-get-ghost_api_admin_identities.md"
+    },
+    {
+      "id": "route-0054",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/integrations",
+        "route_path": "/integrations",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 68,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.integrations.browse)"
+      },
+      "audit_entry": "GET /ghost/api/admin/integrations -> ghost/core/core/server/web/api/endpoints/admin/routes.js:68",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/integrations\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 68\n- Handler summary: mw.authAdminApi, http(api.integrations.browse)",
+      "report_file": "audit-artifacts/url-audits/0054-get-ghost_api_admin_integrations.md"
+    },
+    {
+      "id": "route-0055",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "POST",
+        "path": "/ghost/api/admin/integrations",
+        "route_path": "/integrations",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 70,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.integrations.add)"
+      },
+      "audit_entry": "POST /ghost/api/admin/integrations -> ghost/core/core/server/web/api/endpoints/admin/routes.js:70",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /ghost/api/admin/integrations\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 70\n- Handler summary: mw.authAdminApi, http(api.integrations.add)",
+      "report_file": "audit-artifacts/url-audits/0055-post-ghost_api_admin_integrations.md"
+    },
+    {
+      "id": "route-0056",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "DELETE",
+        "path": "/ghost/api/admin/integrations/:id",
+        "route_path": "/integrations/:id",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 73,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.integrations.destroy)"
+      },
+      "audit_entry": "DELETE /ghost/api/admin/integrations/:id -> ghost/core/core/server/web/api/endpoints/admin/routes.js:73",
+      "suggested_prompt": "请审计这个接口：\n- Method: DELETE\n- URL: /ghost/api/admin/integrations/:id\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 73\n- Handler summary: mw.authAdminApi, http(api.integrations.destroy)",
+      "report_file": "audit-artifacts/url-audits/0056-delete-ghost_api_admin_integrations_id.md"
+    },
+    {
+      "id": "route-0057",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/integrations/:id",
+        "route_path": "/integrations/:id",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 69,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.integrations.read)"
+      },
+      "audit_entry": "GET /ghost/api/admin/integrations/:id -> ghost/core/core/server/web/api/endpoints/admin/routes.js:69",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/integrations/:id\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 69\n- Handler summary: mw.authAdminApi, http(api.integrations.read)",
+      "report_file": "audit-artifacts/url-audits/0057-get-ghost_api_admin_integrations_id.md"
+    },
+    {
+      "id": "route-0058",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "PUT",
+        "path": "/ghost/api/admin/integrations/:id",
+        "route_path": "/integrations/:id",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 72,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.integrations.edit)"
+      },
+      "audit_entry": "PUT /ghost/api/admin/integrations/:id -> ghost/core/core/server/web/api/endpoints/admin/routes.js:72",
+      "suggested_prompt": "请审计这个接口：\n- Method: PUT\n- URL: /ghost/api/admin/integrations/:id\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 72\n- Handler summary: mw.authAdminApi, http(api.integrations.edit)",
+      "report_file": "audit-artifacts/url-audits/0058-put-ghost_api_admin_integrations_id.md"
+    },
+    {
+      "id": "route-0059",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "POST",
+        "path": "/ghost/api/admin/integrations/:id/api_key/:keyid/refresh",
+        "route_path": "/integrations/:id/api_key/:keyid/refresh",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 71,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.integrations.edit)"
+      },
+      "audit_entry": "POST /ghost/api/admin/integrations/:id/api_key/:keyid/refresh -> ghost/core/core/server/web/api/endpoints/admin/routes.js:71",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /ghost/api/admin/integrations/:id/api_key/:keyid/refresh\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 71\n- Handler summary: mw.authAdminApi, http(api.integrations.edit)",
+      "report_file": "audit-artifacts/url-audits/0059-post-ghost_api_admin_integrations_id_api_key_keyid_refresh.md"
+    },
+    {
+      "id": "route-0145",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/settings",
+        "route_path": "/settings",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 87,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.settings.browse)"
+      },
+      "audit_entry": "GET /ghost/api/admin/settings -> ghost/core/core/server/web/api/endpoints/admin/routes.js:87",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/settings\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 87\n- Handler summary: mw.authAdminApi, http(api.settings.browse)",
+      "report_file": "audit-artifacts/url-audits/0145-get-ghost_api_admin_settings.md"
+    },
+    {
+      "id": "route-0146",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "PUT",
+        "path": "/ghost/api/admin/settings",
+        "route_path": "/settings",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 88,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.settings.edit)"
+      },
+      "audit_entry": "PUT /ghost/api/admin/settings -> ghost/core/core/server/web/api/endpoints/admin/routes.js:88",
+      "suggested_prompt": "请审计这个接口：\n- Method: PUT\n- URL: /ghost/api/admin/settings\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 88\n- Handler summary: mw.authAdminApi, http(api.settings.edit)",
+      "report_file": "audit-artifacts/url-audits/0146-put-ghost_api_admin_settings.md"
+    },
+    {
+      "id": "route-0147",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/settings/routes/yaml",
+        "route_path": "/settings/routes/yaml",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 79,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.settings.download)"
+      },
+      "audit_entry": "GET /ghost/api/admin/settings/routes/yaml -> ghost/core/core/server/web/api/endpoints/admin/routes.js:79",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/settings/routes/yaml\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 79\n- Handler summary: mw.authAdminApi, http(api.settings.download)",
+      "report_file": "audit-artifacts/url-audits/0147-get-ghost_api_admin_settings_routes_yaml.md"
+    },
+    {
+      "id": "route-0148",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "POST",
+        "path": "/ghost/api/admin/settings/routes/yaml",
+        "route_path": "/settings/routes/yaml",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 80,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, apiMw.upload.single('routes'), apiMw.upload.validation({type: 'routes'}), http(api.settings.upload)"
+      },
+      "audit_entry": "POST /ghost/api/admin/settings/routes/yaml -> ghost/core/core/server/web/api/endpoints/admin/routes.js:80",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /ghost/api/admin/settings/routes/yaml\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 80\n- Handler summary: mw.authAdminApi, apiMw.upload.single('routes'), apiMw.upload.validation({type: 'routes'}), http(api.settings.upload)",
+      "report_file": "audit-artifacts/url-audits/0148-post-ghost_api_admin_settings_routes_yaml.md"
+    },
+    {
+      "id": "route-0149",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "DELETE",
+        "path": "/ghost/api/admin/settings/stripe/connect",
+        "route_path": "/settings/stripe/connect",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 90,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.settings.disconnectStripeConnectIntegration)"
+      },
+      "audit_entry": "DELETE /ghost/api/admin/settings/stripe/connect -> ghost/core/core/server/web/api/endpoints/admin/routes.js:90",
+      "suggested_prompt": "请审计这个接口：\n- Method: DELETE\n- URL: /ghost/api/admin/settings/stripe/connect\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 90\n- Handler summary: mw.authAdminApi, http(api.settings.disconnectStripeConnectIntegration)",
+      "report_file": "audit-artifacts/url-audits/0149-delete-ghost_api_admin_settings_stripe_connect.md"
+    },
+    {
+      "id": "route-0150",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "PUT",
+        "path": "/ghost/api/admin/settings/verifications",
+        "route_path": "/settings/verifications/",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 89,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.settings.verifyKeyUpdate)"
+      },
+      "audit_entry": "PUT /ghost/api/admin/settings/verifications -> ghost/core/core/server/web/api/endpoints/admin/routes.js:89",
+      "suggested_prompt": "请审计这个接口：\n- Method: PUT\n- URL: /ghost/api/admin/settings/verifications\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 89\n- Handler summary: mw.authAdminApi, http(api.settings.verifyKeyUpdate)",
+      "report_file": "audit-artifacts/url-audits/0150-put-ghost_api_admin_settings_verifications.md"
+    },
+    {
+      "id": "route-0202",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "PUT",
+        "path": "/ghost/api/admin/users/owner",
+        "route_path": "/users/owner",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 101,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.users.transferOwnership)"
+      },
+      "audit_entry": "PUT /ghost/api/admin/users/owner -> ghost/core/core/server/web/api/endpoints/admin/routes.js:101",
+      "suggested_prompt": "请审计这个接口：\n- Method: PUT\n- URL: /ghost/api/admin/users/owner\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 101\n- Handler summary: mw.authAdminApi, http(api.users.transferOwnership)",
+      "report_file": "audit-artifacts/url-audits/0202-put-ghost_api_admin_users_owner.md"
+    },
+    {
+      "id": "route-0224",
+      "status": "pending",
+      "route": {
+        "group": "content_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/content/settings",
+        "route_path": "/settings",
+        "file": "ghost/core/core/server/web/api/endpoints/content/routes.js",
+        "line": 37,
+        "router_var": "router",
+        "handler_summary": "mw.authenticatePublic, http(api.publicSettings.browse)"
+      },
+      "audit_entry": "GET /ghost/api/content/settings -> ghost/core/core/server/web/api/endpoints/content/routes.js:37",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/content/settings\n- File: ghost/core/core/server/web/api/endpoints/content/routes.js\n- Line: 37\n- Handler summary: mw.authenticatePublic, http(api.publicSettings.browse)",
+      "report_file": "audit-artifacts/url-audits/0224-get-ghost_api_content_settings.md"
+    }
+  ]
+}

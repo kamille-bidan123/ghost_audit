@@ -1,0 +1,229 @@
+# Ghost URL Audit Summary
+
+## Status
+
+- Route inventory generated: `269`
+- Queue generated: `269`
+- High-risk batches generated: `6`
+- Completed endpoint reports: `271`
+- Current execution round:
+  - `auth_session`: first 3 completed
+  - `upload_theme_file`: first 3 completed
+  - `external_fetch`: first 3 completed
+
+## Current Notes
+
+- This summary file is intended to aggregate per-endpoint audit reports saved under `audit-artifacts/url-audits/`.
+- Current phase focuses on high-risk interfaces first, then the remaining queues.
+- The environment does not currently provide a `yarn` executable, so helper scripts were run with `node`.
+
+## Current Findings
+
+- `GET /ghost/api/admin/explore`
+  - 发现中风险信息暴露问题：接口返回 `owner_email`、`mrr_stats`、`total_members` 等高价值运营信息，且 integration token 可访问。
+- `POST /ghost/api/admin/db`
+  - 发现高风险 DoS 面：上传链路缺少明确大小/复杂度限制，ZIP 解压和全量扫描发生在请求路径上。
+  - 发现待验证 Zip Slip 风险：安全性依赖底层 `@tryghost/zip` 解压实现。
+  - 发现权限面过宽：integration token 允许调用导入接口。
+- `POST /ghost/api/admin/authentication/password_reset`
+  - 发现中风险账户枚举：用户存在与不存在走不同路径。
+  - 发现中风险限速缺陷：`userReset` 读取 `req.body.username`，与实际输入 `password_reset[0].email` 不一致。
+- `PUT /ghost/api/admin/authentication/password_reset`
+  - 发现待验证暴力尝试防护问题：`tokenSecurity` 计数维护逻辑需运行态确认。
+  - 发现低风险状态泄露点：不同 token 错误类型可能可区分。
+- `GET /ghost/api/admin/members/:id/signin_urls`
+  - 发现高风险待验证授权问题：若 integration token 可通过 endpoint 权限检查，则可直接生成任意 member 的登录 magic link，导致账户接管。
+- `POST /ghost/api/admin/session`
+  - 发现中风险认证设计问题：首次登录用户可跳过设备/邮箱二次验证。
+  - 发现低风险流程压缩问题：密码与 OTP 可在同一请求中合并提交。
+- `POST /ghost/api/admin/members/upload`
+  - 发现高风险 DoS 面：大 CSV 会在导入前被整体解析与重写。
+  - 发现高风险权限面过宽：integration token 可调用成员导入接口，支持批量污染成员资料。
+- `PUT /ghost/api/admin/members/:id/subscriptions/:subscription_id`
+  - 发现高风险权限面过宽：integration token 可直接取消、恢复或修改任意 member 的 Stripe 订阅。
+- `PUT /ghost/api/admin/members/bulk`
+  - 发现高风险权限面过宽：integration token 可批量退订或批量污染标签。
+- `GET /ghost/api/admin/members/events`
+  - 发现高风险敏感信息暴露：integration token 可读取 member 登录、支付、邮件互动等完整事件流。
+- `GET /ghost/api/admin/members/stats/mrr`
+  - 发现高风险商业敏感信息暴露：integration token 可直接读取 MRR 时间序列。
+- `GET /ghost/api/admin/members/stripe_connect`
+  - 发现中高风险权限边界问题：integration token 可触达 Stripe Connect OAuth 初始化流程。
+- `GET /ghost/api/admin/offers` / `GET /ghost/api/admin/offers/:id`
+  - 发现高风险营销敏感信息暴露：integration token 可枚举和读取 offer、折扣与促销配置。
+- `POST /ghost/api/admin/offers` / `PUT /ghost/api/admin/offers/:id`
+  - 发现高风险权限面过宽：integration token 可创建、启停和修改优惠活动与优惠码。
+- `GET /ghost/api/admin/tiers` / `GET /ghost/api/admin/tiers/:id`
+  - 发现高风险定价信息暴露：integration token 可直接读取 tier 定价、试用和可见性配置。
+- `POST /ghost/api/admin/tiers`
+  - 发现高风险权限面过宽：integration token 可直接创建新的付费 tier，且默认 `active`。
+- `GET /ghost/api/admin/automated_emails*`
+  - 当前静态审计未见高可信越权或注入问题；integration token 被明确拦截。
+- `POST` / `PUT /ghost/api/admin/automated_emails*`
+  - 发现低风险已认证 DoS 面：`lexical` 请求体上限高，服务端仅做 JSON 语法校验，缺少节点数量和文本长度约束。
+- `POST /ghost/api/admin/email_previews/posts/:id`
+  - 发现高风险数据外传能力：后台凭证一旦泄露，可把未发布邮件内容直接发往攻击者控制邮箱。
+  - 发现低风险全局限速争用：测试邮件接口所有管理员共享固定限速桶。
+- `PUT /ghost/api/admin/emails/:id/analytics` / `DELETE /ghost/api/admin/emails/analytics`
+  - 发现高风险后台作业 DoS 面：单邮件 analytics 接口实际驱动全局 backfill 调度，且全局单槽容易被“占坑”阻断。
+- `GET /ghost/api/admin/emails/:id/recipient-failures`
+  - 发现高风险 PII 暴露：可直接返回失败成员邮箱、姓名、uuid 和退信细节。
+- `PUT /ghost/api/admin/emails/:id/retry`
+  - 发现高风险发送调度滥用面：重试接口可反复触发批量发送调度，存在资源消耗和重复发送风险。
+- `PUT /ghost/api/admin/links/bulk`
+  - 发现高风险配置污染面：批量 links 配置接口可同时修改多个导航项，影响前台跳转和内容指向。
+- `GET/POST/PUT /ghost/api/admin/newsletters*`
+  - 发现高风险权限面过宽：integration token 可枚举、创建和修改 newsletter 配置及启停状态。
+- `GET/POST/DELETE /ghost/api/admin/pages*`
+  - 发现高风险内容破坏与泄露面：integration token 可读取完整页面内容、创建发布页面，以及删除单页或批量删除页面及其修订/邮件关联数据。
+- `GET/PUT/POST/DELETE /ghost/api/admin/posts*`
+  - 发现高风险内容破坏与泄露面：integration token 可批量删除 posts、导出 posts、复制和修改内容，影响公开内容与关联邮件资产。
+- `GET /ghost/api/admin/search-index/pages|posts|users`
+  - 发现高风险搜索索引暴露：可导出页面、文章与用户搜索索引数据，降低枚举和内容收集成本。
+- `PUT /ghost/api/admin/schedules/:resource/:id`
+  - 发现高风险调度滥用面：可直接操纵内容发布时间与调度状态，影响发布链路。
+- `GET /ghost/api/admin/stats/*`
+  - 本轮继续确认多组中高风险经营数据暴露和查询型 DoS 面，尤其是 post growth/stats/referrers/newsletter stats/top content 相关接口。
+- `GET /ghost/api/admin/site`
+  - 发现中风险站点信息暴露：返回站点配置与运营元数据，属于高价值情报源。
+- `GET /ghost/api/admin/slugs/*`
+  - 发现中低风险枚举面：可用于 slug 可用性探测与内容存在性枚举。
+- `GET/POST/PUT/DELETE /ghost/api/admin/snippets*`
+  - 当前静态审计整体风险较低，未见比内容/邮件/支付链更高的直接高危点。
+- `POST/PUT/DELETE /ghost/api/admin/themes*` / `GET /ghost/api/admin/themes/:name/download`
+  - 继续确认主题链路是高危面：安装、上传、激活、删除和下载都具有高影响，涉及供应链、持久化前台控制和潜在 ZIP/模板风险。
+- `PUT /ghost/api/admin/tiers/:id`
+  - 发现高风险权限面过宽：integration token 可直接修改 tier 定价、试用或可见性。
+- `GET /ghost/api/admin/users/email/:email`
+  - 发现高风险账户枚举面：可按邮箱直接探测后台用户存在性。
+- `GET/PUT /ghost/api/admin/users/:id/token`
+  - 发现中风险 token 管理面：涉及用户 token 读取/轮换，是高价值凭证操作链。
+- `GET /ghost/api/content/*`
+  - 继续确认 content API 的公开枚举与数据泄露面广泛存在，且 `?key=` 查询参数承载凭据的问题仍然成立。
+- `GET /ghost/api/content/search-index/*`
+  - 发现高风险公开索引暴露：文章、作者、标签搜索索引降低大规模枚举和镜像成本。
+- `GET /ghost/api/content/newsletters` / `GET /ghost/api/content/offers/:id` / `GET /ghost/api/content/tiers`
+  - 发现中高风险业务情报暴露：公开暴露邮件、优惠和定价资产配置。
+- `GET /ghost/api/drop` / `GET /ghost/api/job/:timeout` / `GET /ghost/api/slow/:timeout`
+  - 已确认 testmode 风格接口具有高风险调试/DoS 价值，生产暴露时影响明显。
+- `GET/POST/PUT /members/api/member*` / `GET/PUT /members/api/member/newsletters`
+  - 继续确认 members 资料、偏好和会话接口存在中高风险隐私与账户状态暴露面。
+- `POST /members/api/create-stripe-update-session`
+  - 发现高风险 billing 会话滥用面，需重点验证会话绑定和返回 URL 约束。
+- `POST /members/api/send-magic-link` / `POST /members/api/verify-otc`
+  - 继续确认 magic link / OTC 链路存在枚举、滥发和验证码滥用面。
+- `PUT /members/api/subscriptions/:id` / `POST /members/api/subscriptions/:id/apply-offer`
+  - 发现中风险会员订阅修改与优惠应用面，需结合 Stripe 状态和业务约束验证完整性。
+- `POST /members/api/comments*`
+  - 发现若干中低风险评论滥用、内容枚举和举报/like 交互面。
+- `POST /webmentions/receive`
+  - 发现中风险外联输入面，需关注来源验证、资源消耗与后续内容消费链。
+
+## Final Status
+
+- Queue remaining: `0`
+- 所有扫描出的队列接口均已生成单接口审计报告。
+- `GET /ghost/api/admin/comments*`
+  - 当前主要是后台可见性和枚举面，已发现若干中低风险数据暴露/滥用点，但未见比邮件与内容链更高的直接高危问题。
+- `PUT /ghost/api/admin/webhooks/:id`
+  - 发现高风险存储型 SSRF 配置面：可修改现有 webhook 的 `target_url` 与 `event`，把 Ghost 后续回调导向攻击者或内网目标。
+- `POST /ghost/api/admin/webhooks`
+  - 创建接口同样构成高风险存储型 SSRF 配置面，可把未来 webhook 回调持久化指向攻击者或内网目标。
+- `POST /members/webhooks/stripe`
+  - 高影响回调入口；若 webhook secret 泄露，可直接伪造计费与会员状态事件。
+  - 已标出待验证重放/幂等风险。
+- `GET /ghost/api/admin/actions` / `GET /ghost/api/admin/config` / `GET /ghost/api/admin/identities`
+  - 继续暴露高价值后台配置与标识信息，需结合 integration/staff token 的可见范围评估最小权限。
+- `PUT /ghost/api/admin/settings`
+  - 系统级配置写入口，需重点验证返回体是否会回显敏感设置。
+- `PUT /ghost/api/admin/users/owner`
+  - 当前代码未见越权，但这是最高价值持久化控制动作，必须依赖上游会话安全。
+- `GET /ghost/api/content/settings`
+  - 再次确认内容 API `?key=` 查询参数承载凭据的泄露面问题。
+- `PUT /ghost/api/admin/custom_theme_settings`
+  - 发现可能的存储型前台风险：部分 setting 类型缺乏严格服务端格式校验，后续是否落地为 XSS 取决于主题模板消费方式。
+- `GET /ghost/api/admin/config/featurebase`
+  - 发现低风险异常点：路由绑定目标与 controller 定义疑似不一致，需运行态验证。
+- `GET /ghost/api/admin/oembed`
+  - 识别为高价值 SSRF 入口：当前已有较成熟私网阻断，但开发环境会显式放松这层防护。
+- `GET /ghost/api/admin/incoming_recommendations`
+  - 主要风险为外部元数据二次消费，后续需继续追前端渲染链判断是否会落地为后台展示型 XSS。
+
+## Completed Reports
+
+- [0006-post-ghost_api_admin_authentication_global_password_reset.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0006-post-ghost_api_admin_authentication_global_password_reset.md)
+- [0007-get-ghost_api_admin_authentication_invitation.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0007-get-ghost_api_admin_authentication_invitation.md)
+- [0008-post-ghost_api_admin_authentication_invitation.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0008-post-ghost_api_admin_authentication_invitation.md)
+- [0029-get-ghost_api_admin_config_featurebase.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0029-get-ghost_api_admin_config_featurebase.md)
+- [0030-get-ghost_api_admin_custom_theme_settings.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0030-get-ghost_api_admin_custom_theme_settings.md)
+- [0031-put-ghost_api_admin_custom_theme_settings.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0031-put-ghost_api_admin_custom_theme_settings.md)
+- [0034-post-ghost_api_admin_db.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0034-post-ghost_api_admin_db.md)
+- [0047-get-ghost_api_admin_explore.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0047-get-ghost_api_admin_explore.md)
+- [0048-get-ghost_api_admin_featurebase_token.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0048-get-ghost_api_admin_featurebase_token.md)
+- [0053-get-ghost_api_admin_incoming_recommendations.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0053-get-ghost_api_admin_incoming_recommendations.md)
+- [0094-get-ghost_api_admin_mentions.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0094-get-ghost_api_admin_mentions.md)
+- [0103-get-ghost_api_admin_oembed.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0103-get-ghost_api_admin_oembed.md)
+- [0009-post-ghost_api_admin_authentication_password_reset.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0009-post-ghost_api_admin_authentication_password_reset.md)
+- [0010-put-ghost_api_admin_authentication_password_reset.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0010-put-ghost_api_admin_authentication_password_reset.md)
+- [0011-get-ghost_api_admin_authentication_setup.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0011-get-ghost_api_admin_authentication_setup.md)
+- [0012-post-ghost_api_admin_authentication_setup.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0012-post-ghost_api_admin_authentication_setup.md)
+- [0013-put-ghost_api_admin_authentication_setup.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0013-put-ghost_api_admin_authentication_setup.md)
+- [0035-post-ghost_api_admin_db_backup.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0035-post-ghost_api_admin_db_backup.md)
+- [0036-post-ghost_api_admin_db_media_inline.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0036-post-ghost_api_admin_db_media_inline.md)
+- [0050-post-ghost_api_admin_files_upload.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0050-post-ghost_api_admin_files_upload.md)
+- [0082-delete-ghost_api_admin_members_id_sessions.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0082-delete-ghost_api_admin_members_id_sessions.md)
+- [0083-get-ghost_api_admin_members_id_signin_urls.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0083-get-ghost_api_admin_members_id_signin_urls.md)
+- [0099-put-ghost_api_admin_newsletters_verifications.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0099-put-ghost_api_admin_newsletters_verifications.md)
+- [0141-delete-ghost_api_admin_session.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0141-delete-ghost_api_admin_session.md)
+- [0142-post-ghost_api_admin_session.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0142-post-ghost_api_admin_session.md)
+- [0143-post-ghost_api_admin_session_verify.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0143-post-ghost_api_admin_session_verify.md)
+- [0144-put-ghost_api_admin_session_verify.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0144-put-ghost_api_admin_session_verify.md)
+- [0092-get-ghost_api_admin_members_upload.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0092-get-ghost_api_admin_members_upload.md)
+- [0093-post-ghost_api_admin_members_upload.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0093-post-ghost_api_admin_members_upload.md)
+- [0134-post-ghost_api_admin_redirects_upload.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0134-post-ghost_api_admin_redirects_upload.md)
+- [0206-delete-ghost_api_admin_webhooks_id.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0206-delete-ghost_api_admin_webhooks_id.md)
+- [0207-put-ghost_api_admin_webhooks_id.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0207-put-ghost_api_admin_webhooks_id.md)
+- [0220-get-ghost_api_content_recommendations.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0220-get-ghost_api_content_recommendations.md)
+- [0205-post-ghost_api_admin_webhooks.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0205-post-ghost_api_admin_webhooks.md)
+- [0224-get-ghost_api_content_settings.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0224-get-ghost_api_content_settings.md)
+- [0268-post-members_webhooks_stripe.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0268-post-members_webhooks_stripe.md)
+- [0005-get-ghost_api_admin_actions.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0005-get-ghost_api_admin_actions.md)
+- [0028-get-ghost_api_admin_config.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0028-get-ghost_api_admin_config.md)
+- [0051-get-ghost_api_admin_identities.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0051-get-ghost_api_admin_identities.md)
+- [0054-get-ghost_api_admin_integrations.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0054-get-ghost_api_admin_integrations.md)
+- [0055-post-ghost_api_admin_integrations.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0055-post-ghost_api_admin_integrations.md)
+- [0049-get-ghost_api_admin_feedback_id.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0049-get-ghost_api_admin_feedback_id.md)
+- [0074-delete-ghost_api_admin_members.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0074-delete-ghost_api_admin_members.md)
+- [0075-get-ghost_api_admin_members.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0075-get-ghost_api_admin_members.md)
+- [0076-post-ghost_api_admin_members.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0076-post-ghost_api_admin_members.md)
+- [0077-delete-ghost_api_admin_members_id.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0077-delete-ghost_api_admin_members_id.md)
+- [0146-put-ghost_api_admin_settings.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0146-put-ghost_api_admin_settings.md)
+- [0149-delete-ghost_api_admin_settings_stripe_connect.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0149-delete-ghost_api_admin_settings_stripe_connect.md)
+- [0202-put-ghost_api_admin_users_owner.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0202-put-ghost_api_admin_users_owner.md)
+- [0085-put-ghost_api_admin_members_id_subscriptions_subscription_id.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0085-put-ghost_api_admin_members_id_subscriptions_subscription_id.md)
+- [0086-delete-ghost_api_admin_members_id_suppression.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0086-delete-ghost_api_admin_members_id_suppression.md)
+- [0087-put-ghost_api_admin_members_bulk.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0087-put-ghost_api_admin_members_bulk.md)
+- [0088-get-ghost_api_admin_members_events.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0088-get-ghost_api_admin_members_events.md)
+- [0089-get-ghost_api_admin_members_stats_count.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0089-get-ghost_api_admin_members_stats_count.md)
+- [0090-get-ghost_api_admin_members_stats_mrr.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0090-get-ghost_api_admin_members_stats_mrr.md)
+- [0091-get-ghost_api_admin_members_stripe_connect.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0091-get-ghost_api_admin_members_stripe_connect.md)
+- [0014-get-ghost_api_admin_automated_emails.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0014-get-ghost_api_admin_automated_emails.md)
+- [0015-post-ghost_api_admin_automated_emails.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0015-post-ghost_api_admin_automated_emails.md)
+- [0016-delete-ghost_api_admin_automated_emails_id.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0016-delete-ghost_api_admin_automated_emails_id.md)
+- [0017-get-ghost_api_admin_automated_emails_id.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0017-get-ghost_api_admin_automated_emails_id.md)
+- [0018-put-ghost_api_admin_automated_emails_id.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0018-put-ghost_api_admin_automated_emails_id.md)
+- [0104-get-ghost_api_admin_offers.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0104-get-ghost_api_admin_offers.md)
+- [0105-post-ghost_api_admin_offers.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0105-post-ghost_api_admin_offers.md)
+- [0106-get-ghost_api_admin_offers_id.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0106-get-ghost_api_admin_offers_id.md)
+- [0107-put-ghost_api_admin_offers_id.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0107-put-ghost_api_admin_offers_id.md)
+- [0172-get-ghost_api_admin_stats_subscriptions.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0172-get-ghost_api_admin_stats_subscriptions.md)
+- [0190-get-ghost_api_admin_tiers.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0190-get-ghost_api_admin_tiers.md)
+- [0191-post-ghost_api_admin_tiers.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0191-post-ghost_api_admin_tiers.md)
+- [0192-get-ghost_api_admin_tiers_id.md](/Users/lometsj/Documents/llm_tool/Ghost/audit-artifacts/url-audits/0192-get-ghost_api_admin_tiers_id.md)
+
+## Output Conventions
+
+- Single endpoint reports: `audit-artifacts/url-audits/*.md`
+- Route inventory: `audit-artifacts/ghost-routes.json`
+- Queue: `audit-artifacts/url-audit-queue.json`
+- Risk batches: `audit-artifacts/high-risk-url-batches.json`

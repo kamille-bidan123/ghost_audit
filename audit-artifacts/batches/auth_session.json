@@ -1,0 +1,492 @@
+{
+  "name": "auth_session",
+  "count": 27,
+  "items": [
+    {
+      "id": "route-0006",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "POST",
+        "path": "/ghost/api/admin/authentication/global_password_reset",
+        "route_path": "/authentication/global_password_reset",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 293,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.authentication.resetAllPasswords)"
+      },
+      "audit_entry": "POST /ghost/api/admin/authentication/global_password_reset -> ghost/core/core/server/web/api/endpoints/admin/routes.js:293",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /ghost/api/admin/authentication/global_password_reset\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 293\n- Handler summary: mw.authAdminApi, http(api.authentication.resetAllPasswords)",
+      "report_file": "audit-artifacts/url-audits/0006-post-ghost_api_admin_authentication_global_password_reset.md"
+    },
+    {
+      "id": "route-0007",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/authentication/invitation",
+        "route_path": "/authentication/invitation",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 289,
+        "router_var": "router",
+        "handler_summary": "http(api.authentication.isInvitation)"
+      },
+      "audit_entry": "GET /ghost/api/admin/authentication/invitation -> ghost/core/core/server/web/api/endpoints/admin/routes.js:289",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/authentication/invitation\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 289\n- Handler summary: http(api.authentication.isInvitation)",
+      "report_file": "audit-artifacts/url-audits/0007-get-ghost_api_admin_authentication_invitation.md"
+    },
+    {
+      "id": "route-0008",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "POST",
+        "path": "/ghost/api/admin/authentication/invitation",
+        "route_path": "/authentication/invitation",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 288,
+        "router_var": "router",
+        "handler_summary": "http(api.authentication.acceptInvitation)"
+      },
+      "audit_entry": "POST /ghost/api/admin/authentication/invitation -> ghost/core/core/server/web/api/endpoints/admin/routes.js:288",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /ghost/api/admin/authentication/invitation\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 288\n- Handler summary: http(api.authentication.acceptInvitation)",
+      "report_file": "audit-artifacts/url-audits/0008-post-ghost_api_admin_authentication_invitation.md"
+    },
+    {
+      "id": "route-0009",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "POST",
+        "path": "/ghost/api/admin/authentication/password_reset",
+        "route_path": "/authentication/password_reset",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 282,
+        "router_var": "router",
+        "handler_summary": "shared.middleware.brute.globalReset, shared.middleware.brute.userReset, http(api.authentication.generateResetToken)"
+      },
+      "audit_entry": "POST /ghost/api/admin/authentication/password_reset -> ghost/core/core/server/web/api/endpoints/admin/routes.js:282",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /ghost/api/admin/authentication/password_reset\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 282\n- Handler summary: shared.middleware.brute.globalReset, shared.middleware.brute.userReset, http(api.authentication.generateResetToken)",
+      "report_file": "audit-artifacts/url-audits/0009-post-ghost_api_admin_authentication_password_reset.md"
+    },
+    {
+      "id": "route-0010",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "PUT",
+        "path": "/ghost/api/admin/authentication/password_reset",
+        "route_path": "/authentication/password_reset",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 287,
+        "router_var": "router",
+        "handler_summary": "shared.middleware.brute.globalBlock, http(api.authentication.resetPassword)"
+      },
+      "audit_entry": "PUT /ghost/api/admin/authentication/password_reset -> ghost/core/core/server/web/api/endpoints/admin/routes.js:287",
+      "suggested_prompt": "请审计这个接口：\n- Method: PUT\n- URL: /ghost/api/admin/authentication/password_reset\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 287\n- Handler summary: shared.middleware.brute.globalBlock, http(api.authentication.resetPassword)",
+      "report_file": "audit-artifacts/url-audits/0010-put-ghost_api_admin_authentication_password_reset.md"
+    },
+    {
+      "id": "route-0011",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/authentication/setup",
+        "route_path": "/authentication/setup",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 292,
+        "router_var": "router",
+        "handler_summary": "http(api.authentication.isSetup)"
+      },
+      "audit_entry": "GET /ghost/api/admin/authentication/setup -> ghost/core/core/server/web/api/endpoints/admin/routes.js:292",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/authentication/setup\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 292\n- Handler summary: http(api.authentication.isSetup)",
+      "report_file": "audit-artifacts/url-audits/0011-get-ghost_api_admin_authentication_setup.md"
+    },
+    {
+      "id": "route-0012",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "POST",
+        "path": "/ghost/api/admin/authentication/setup",
+        "route_path": "/authentication/setup",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 290,
+        "router_var": "router",
+        "handler_summary": "http(api.authentication.setup)"
+      },
+      "audit_entry": "POST /ghost/api/admin/authentication/setup -> ghost/core/core/server/web/api/endpoints/admin/routes.js:290",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /ghost/api/admin/authentication/setup\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 290\n- Handler summary: http(api.authentication.setup)",
+      "report_file": "audit-artifacts/url-audits/0012-post-ghost_api_admin_authentication_setup.md"
+    },
+    {
+      "id": "route-0013",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "PUT",
+        "path": "/ghost/api/admin/authentication/setup",
+        "route_path": "/authentication/setup",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 291,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.authentication.updateSetup)"
+      },
+      "audit_entry": "PUT /ghost/api/admin/authentication/setup -> ghost/core/core/server/web/api/endpoints/admin/routes.js:291",
+      "suggested_prompt": "请审计这个接口：\n- Method: PUT\n- URL: /ghost/api/admin/authentication/setup\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 291\n- Handler summary: mw.authAdminApi, http(api.authentication.updateSetup)",
+      "report_file": "audit-artifacts/url-audits/0013-put-ghost_api_admin_authentication_setup.md"
+    },
+    {
+      "id": "route-0082",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "DELETE",
+        "path": "/ghost/api/admin/members/:id/sessions",
+        "route_path": "/members/:id/sessions",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 149,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.members.logout)"
+      },
+      "audit_entry": "DELETE /ghost/api/admin/members/:id/sessions -> ghost/core/core/server/web/api/endpoints/admin/routes.js:149",
+      "suggested_prompt": "请审计这个接口：\n- Method: DELETE\n- URL: /ghost/api/admin/members/:id/sessions\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 149\n- Handler summary: mw.authAdminApi, http(api.members.logout)",
+      "report_file": "audit-artifacts/url-audits/0082-delete-ghost_api_admin_members_id_sessions.md"
+    },
+    {
+      "id": "route-0083",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/members/:id/signin_urls",
+        "route_path": "/members/:id/signin_urls",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 155,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.memberSigninUrls.read)"
+      },
+      "audit_entry": "GET /ghost/api/admin/members/:id/signin_urls -> ghost/core/core/server/web/api/endpoints/admin/routes.js:155",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/members/:id/signin_urls\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 155\n- Handler summary: mw.authAdminApi, http(api.memberSigninUrls.read)",
+      "report_file": "audit-artifacts/url-audits/0083-get-ghost_api_admin_members_id_signin_urls.md"
+    },
+    {
+      "id": "route-0099",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "PUT",
+        "path": "/ghost/api/admin/newsletters/verifications",
+        "route_path": "/newsletters/verifications/",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 379,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.newsletters.verifyPropertyUpdate)"
+      },
+      "audit_entry": "PUT /ghost/api/admin/newsletters/verifications -> ghost/core/core/server/web/api/endpoints/admin/routes.js:379",
+      "suggested_prompt": "请审计这个接口：\n- Method: PUT\n- URL: /ghost/api/admin/newsletters/verifications\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 379\n- Handler summary: mw.authAdminApi, http(api.newsletters.verifyPropertyUpdate)",
+      "report_file": "audit-artifacts/url-audits/0099-put-ghost_api_admin_newsletters_verifications.md"
+    },
+    {
+      "id": "route-0141",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "DELETE",
+        "path": "/ghost/api/admin/session",
+        "route_path": "/session",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 274,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.session.delete)"
+      },
+      "audit_entry": "DELETE /ghost/api/admin/session -> ghost/core/core/server/web/api/endpoints/admin/routes.js:274",
+      "suggested_prompt": "请审计这个接口：\n- Method: DELETE\n- URL: /ghost/api/admin/session\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 274\n- Handler summary: mw.authAdminApi, http(api.session.delete)",
+      "report_file": "audit-artifacts/url-audits/0141-delete-ghost_api_admin_session.md"
+    },
+    {
+      "id": "route-0142",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "POST",
+        "path": "/ghost/api/admin/session",
+        "route_path": "/session",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 269,
+        "router_var": "router",
+        "handler_summary": "shared.middleware.brute.globalBlock, shared.middleware.brute.userLogin, http(api.session.add)"
+      },
+      "audit_entry": "POST /ghost/api/admin/session -> ghost/core/core/server/web/api/endpoints/admin/routes.js:269",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /ghost/api/admin/session\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 269\n- Handler summary: shared.middleware.brute.globalBlock, shared.middleware.brute.userLogin, http(api.session.add)",
+      "report_file": "audit-artifacts/url-audits/0142-post-ghost_api_admin_session.md"
+    },
+    {
+      "id": "route-0143",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "POST",
+        "path": "/ghost/api/admin/session/verify",
+        "route_path": "/session/verify",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 275,
+        "router_var": "router",
+        "handler_summary": "shared.middleware.brute.sendVerificationCode, http(api.session.sendVerification)"
+      },
+      "audit_entry": "POST /ghost/api/admin/session/verify -> ghost/core/core/server/web/api/endpoints/admin/routes.js:275",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /ghost/api/admin/session/verify\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 275\n- Handler summary: shared.middleware.brute.sendVerificationCode, http(api.session.sendVerification)",
+      "report_file": "audit-artifacts/url-audits/0143-post-ghost_api_admin_session_verify.md"
+    },
+    {
+      "id": "route-0144",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "PUT",
+        "path": "/ghost/api/admin/session/verify",
+        "route_path": "/session/verify",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 276,
+        "router_var": "router",
+        "handler_summary": "shared.middleware.brute.userVerification, http(api.session.verify)"
+      },
+      "audit_entry": "PUT /ghost/api/admin/session/verify -> ghost/core/core/server/web/api/endpoints/admin/routes.js:276",
+      "suggested_prompt": "请审计这个接口：\n- Method: PUT\n- URL: /ghost/api/admin/session/verify\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 276\n- Handler summary: shared.middleware.brute.userVerification, http(api.session.verify)",
+      "report_file": "audit-artifacts/url-audits/0144-put-ghost_api_admin_session_verify.md"
+    },
+    {
+      "id": "route-0150",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "PUT",
+        "path": "/ghost/api/admin/settings/verifications",
+        "route_path": "/settings/verifications/",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 89,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.settings.verifyKeyUpdate)"
+      },
+      "audit_entry": "PUT /ghost/api/admin/settings/verifications -> ghost/core/core/server/web/api/endpoints/admin/routes.js:89",
+      "suggested_prompt": "请审计这个接口：\n- Method: PUT\n- URL: /ghost/api/admin/settings/verifications\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 89\n- Handler summary: mw.authAdminApi, http(api.settings.verifyKeyUpdate)",
+      "report_file": "audit-artifacts/url-audits/0150-put-ghost_api_admin_settings_verifications.md"
+    },
+    {
+      "id": "route-0246",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "POST",
+        "path": "/members/api/create-stripe-billing-portal-session",
+        "route_path": "/api/create-stripe-billing-portal-session",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 110,
+        "router_var": "membersApp",
+        "handler_summary": "function lazyCreateBillingPortalSessionMw(req, res, next) { return membersService.api.middleware.createBillingPortalSession(req, res, next"
+      },
+      "audit_entry": "POST /members/api/create-stripe-billing-portal-session -> ghost/core/core/server/web/members/app.js:110",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /members/api/create-stripe-billing-portal-session\n- File: ghost/core/core/server/web/members/app.js\n- Line: 110\n- Handler summary: function lazyCreateBillingPortalSessionMw(req, res, next) { return membersService.api.middleware.createBillingPortalSession(req, res, next",
+      "report_file": "audit-artifacts/url-audits/0246-post-members_api_create-stripe-billing-portal-session.md"
+    },
+    {
+      "id": "route-0247",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "POST",
+        "path": "/members/api/create-stripe-checkout-session",
+        "route_path": "/api/create-stripe-checkout-session",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 104,
+        "router_var": "membersApp",
+        "handler_summary": "function lazyCreateCheckoutSessionMw(req, res, next) { return membersService.api.middleware.createCheckoutSession(req, res, next"
+      },
+      "audit_entry": "POST /members/api/create-stripe-checkout-session -> ghost/core/core/server/web/members/app.js:104",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /members/api/create-stripe-checkout-session\n- File: ghost/core/core/server/web/members/app.js\n- Line: 104\n- Handler summary: function lazyCreateCheckoutSessionMw(req, res, next) { return membersService.api.middleware.createCheckoutSession(req, res, next",
+      "report_file": "audit-artifacts/url-audits/0247-post-members_api_create-stripe-checkout-session.md"
+    },
+    {
+      "id": "route-0248",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "POST",
+        "path": "/members/api/create-stripe-update-session",
+        "route_path": "/api/create-stripe-update-session",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 107,
+        "router_var": "membersApp",
+        "handler_summary": "function lazyCreateCheckoutSetupSessionMw(req, res, next) { return membersService.api.middleware.createCheckoutSetupSession(req, res, next"
+      },
+      "audit_entry": "POST /members/api/create-stripe-update-session -> ghost/core/core/server/web/members/app.js:107",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /members/api/create-stripe-update-session\n- File: ghost/core/core/server/web/members/app.js\n- Line: 107\n- Handler summary: function lazyCreateCheckoutSetupSessionMw(req, res, next) { return membersService.api.middleware.createCheckoutSetupSession(req, res, next",
+      "report_file": "audit-artifacts/url-audits/0248-post-members_api_create-stripe-update-session.md"
+    },
+    {
+      "id": "route-0249",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "POST",
+        "path": "/members/api/feedback",
+        "route_path": "/api/feedback",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 124,
+        "router_var": "membersApp",
+        "handler_summary": "labs.enabledMiddleware('audienceFeedback'), bodyParser.json({limit: '50mb'}), middleware.loadMemberSession, middleware.authMemberByUuid, http(api.feedbackMembers.add)"
+      },
+      "audit_entry": "POST /members/api/feedback -> ghost/core/core/server/web/members/app.js:124",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /members/api/feedback\n- File: ghost/core/core/server/web/members/app.js\n- Line: 124\n- Handler summary: labs.enabledMiddleware('audienceFeedback'), bodyParser.json({limit: '50mb'}), middleware.loadMemberSession, middleware.authMemberByUuid, http(api.feedbackMembers.add)",
+      "report_file": "audit-artifacts/url-audits/0249-post-members_api_feedback.md"
+    },
+    {
+      "id": "route-0251",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "GET",
+        "path": "/members/api/member",
+        "route_path": "/api/member",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 58,
+        "router_var": "membersApp",
+        "handler_summary": "middleware.loadMemberSession, middleware.accessInfoSession, middleware.getMemberData"
+      },
+      "audit_entry": "GET /members/api/member -> ghost/core/core/server/web/members/app.js:58",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /members/api/member\n- File: ghost/core/core/server/web/members/app.js\n- Line: 58\n- Handler summary: middleware.loadMemberSession, middleware.accessInfoSession, middleware.getMemberData",
+      "report_file": "audit-artifacts/url-audits/0251-get-members_api_member.md"
+    },
+    {
+      "id": "route-0259",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "POST",
+        "path": "/members/api/recommendations/:id/clicked",
+        "route_path": "/api/recommendations/:id/clicked",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 142,
+        "router_var": "membersApp",
+        "handler_summary": "middleware.loadMemberSession, http(api.recommendationsPublic.trackClicked)"
+      },
+      "audit_entry": "POST /members/api/recommendations/:id/clicked -> ghost/core/core/server/web/members/app.js:142",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /members/api/recommendations/:id/clicked\n- File: ghost/core/core/server/web/members/app.js\n- Line: 142\n- Handler summary: middleware.loadMemberSession, http(api.recommendationsPublic.trackClicked)",
+      "report_file": "audit-artifacts/url-audits/0259-post-members_api_recommendations_id_clicked.md"
+    },
+    {
+      "id": "route-0260",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "POST",
+        "path": "/members/api/recommendations/:id/subscribed",
+        "route_path": "/api/recommendations/:id/subscribed",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 149,
+        "router_var": "membersApp",
+        "handler_summary": "middleware.loadMemberSession, http(api.recommendationsPublic.trackSubscribed)"
+      },
+      "audit_entry": "POST /members/api/recommendations/:id/subscribed -> ghost/core/core/server/web/members/app.js:149",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /members/api/recommendations/:id/subscribed\n- File: ghost/core/core/server/web/members/app.js\n- Line: 149\n- Handler summary: middleware.loadMemberSession, http(api.recommendationsPublic.trackSubscribed)",
+      "report_file": "audit-artifacts/url-audits/0260-post-members_api_recommendations_id_subscribed.md"
+    },
+    {
+      "id": "route-0261",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "POST",
+        "path": "/members/api/send-magic-link",
+        "route_path": "/api/send-magic-link",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 80,
+        "router_var": "membersApp",
+        "handler_summary": "bodyParser.json(), middleware.verifyIntegrityToken, // Prevent brute forcing email addresses (user enumeration) shared.middleware.brute.membersAuthEnumeration, // Prevent brute forcing passwords for the same email address shared.middleware.brute.membersAuth, // NOTE: this is wrapped in a function to ensure we always go via the getter function lazySendMagicLinkMw(req, res, next) { return membersService.api.middleware.sendMagicLink(req, res, next"
+      },
+      "audit_entry": "POST /members/api/send-magic-link -> ghost/core/core/server/web/members/app.js:80",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /members/api/send-magic-link\n- File: ghost/core/core/server/web/members/app.js\n- Line: 80\n- Handler summary: bodyParser.json(), middleware.verifyIntegrityToken, // Prevent brute forcing email addresses (user enumeration) shared.middleware.brute.membersAuthEnumeration, // Prevent brute forcing passwords for the same email address shared.middleware.brute.membersAuth, // NOTE: this is wrapped in a function to ensure we always go via the getter function lazySendMagicLinkMw(req, res, next) { return membersService.api.middleware.sendMagicLink(req, res, next",
+      "report_file": "audit-artifacts/url-audits/0261-post-members_api_send-magic-link.md"
+    },
+    {
+      "id": "route-0262",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "DELETE",
+        "path": "/members/api/session",
+        "route_path": "/api/session",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 76,
+        "router_var": "membersApp",
+        "handler_summary": "bodyParser.json({limit: '5mb'}), middleware.deleteSession"
+      },
+      "audit_entry": "DELETE /members/api/session -> ghost/core/core/server/web/members/app.js:76",
+      "suggested_prompt": "请审计这个接口：\n- Method: DELETE\n- URL: /members/api/session\n- File: ghost/core/core/server/web/members/app.js\n- Line: 76\n- Handler summary: bodyParser.json({limit: '5mb'}), middleware.deleteSession",
+      "report_file": "audit-artifacts/url-audits/0262-delete-members_api_session.md"
+    },
+    {
+      "id": "route-0263",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "GET",
+        "path": "/members/api/session",
+        "route_path": "/api/session",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 75,
+        "router_var": "membersApp",
+        "handler_summary": "middleware.getIdentityToken"
+      },
+      "audit_entry": "GET /members/api/session -> ghost/core/core/server/web/members/app.js:75",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /members/api/session\n- File: ghost/core/core/server/web/members/app.js\n- Line: 75\n- Handler summary: middleware.getIdentityToken",
+      "report_file": "audit-artifacts/url-audits/0263-get-members_api_session.md"
+    },
+    {
+      "id": "route-0267",
+      "status": "pending",
+      "route": {
+        "group": "members",
+        "category": "api",
+        "method": "POST",
+        "path": "/members/api/verify-otc",
+        "route_path": "/api/verify-otc",
+        "file": "ghost/core/core/server/web/members/app.js",
+        "line": 93,
+        "router_var": "membersApp",
+        "handler_summary": "bodyParser.json(), middleware.verifyIntegrityToken, shared.middleware.brute.otcVerificationEnumeration, shared.middleware.brute.otcVerification, // NOTE: this is wrapped in a function to ensure we always go via the getter function lazyVerifyOTCMw(req, res, next) { return membersService.api.middleware.verifyOTC(req, res, next"
+      },
+      "audit_entry": "POST /members/api/verify-otc -> ghost/core/core/server/web/members/app.js:93",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /members/api/verify-otc\n- File: ghost/core/core/server/web/members/app.js\n- Line: 93\n- Handler summary: bodyParser.json(), middleware.verifyIntegrityToken, shared.middleware.brute.otcVerificationEnumeration, shared.middleware.brute.otcVerification, // NOTE: this is wrapped in a function to ensure we always go via the getter function lazyVerifyOTCMw(req, res, next) { return membersService.api.middleware.verifyOTC(req, res, next",
+      "report_file": "audit-artifacts/url-audits/0267-post-members_api_verify-otc.md"
+    }
+  ]
+}

@@ -1,0 +1,384 @@
+{
+  "name": "upload_theme_file",
+  "count": 21,
+  "items": [
+    {
+      "id": "route-0030",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/custom_theme_settings",
+        "route_path": "/custom_theme_settings",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 373,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.customThemeSettings.browse)"
+      },
+      "audit_entry": "GET /ghost/api/admin/custom_theme_settings -> ghost/core/core/server/web/api/endpoints/admin/routes.js:373",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/custom_theme_settings\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 373\n- Handler summary: mw.authAdminApi, http(api.customThemeSettings.browse)",
+      "report_file": "audit-artifacts/url-audits/0030-get-ghost_api_admin_custom_theme_settings.md"
+    },
+    {
+      "id": "route-0031",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "PUT",
+        "path": "/ghost/api/admin/custom_theme_settings",
+        "route_path": "/custom_theme_settings",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 374,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.customThemeSettings.edit)"
+      },
+      "audit_entry": "PUT /ghost/api/admin/custom_theme_settings -> ghost/core/core/server/web/api/endpoints/admin/routes.js:374",
+      "suggested_prompt": "请审计这个接口：\n- Method: PUT\n- URL: /ghost/api/admin/custom_theme_settings\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 374\n- Handler summary: mw.authAdminApi, http(api.customThemeSettings.edit)",
+      "report_file": "audit-artifacts/url-audits/0031-put-ghost_api_admin_custom_theme_settings.md"
+    },
+    {
+      "id": "route-0034",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "POST",
+        "path": "/ghost/api/admin/db",
+        "route_path": "/db",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 241,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, apiMw.upload.single('importfile'), apiMw.upload.validation({type: 'db'}), http(api.db.importContent)"
+      },
+      "audit_entry": "POST /ghost/api/admin/db -> ghost/core/core/server/web/api/endpoints/admin/routes.js:241",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /ghost/api/admin/db\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 241\n- Handler summary: mw.authAdminApi, apiMw.upload.single('importfile'), apiMw.upload.validation({type: 'db'}), http(api.db.importContent)",
+      "report_file": "audit-artifacts/url-audits/0034-post-ghost_api_admin_db.md"
+    },
+    {
+      "id": "route-0035",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "POST",
+        "path": "/ghost/api/admin/db/backup",
+        "route_path": "/db/backup",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 248,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.db.backupContent)"
+      },
+      "audit_entry": "POST /ghost/api/admin/db/backup -> ghost/core/core/server/web/api/endpoints/admin/routes.js:248",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /ghost/api/admin/db/backup\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 248\n- Handler summary: mw.authAdminApi, http(api.db.backupContent)",
+      "report_file": "audit-artifacts/url-audits/0035-post-ghost_api_admin_db_backup.md"
+    },
+    {
+      "id": "route-0036",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "POST",
+        "path": "/ghost/api/admin/db/media/inline",
+        "route_path": "/db/media/inline",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 253,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.db.inlineMedia)"
+      },
+      "audit_entry": "POST /ghost/api/admin/db/media/inline -> ghost/core/core/server/web/api/endpoints/admin/routes.js:253",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /ghost/api/admin/db/media/inline\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 253\n- Handler summary: mw.authAdminApi, http(api.db.inlineMedia)",
+      "report_file": "audit-artifacts/url-audits/0036-post-ghost_api_admin_db_media_inline.md"
+    },
+    {
+      "id": "route-0050",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "POST",
+        "path": "/ghost/api/admin/files/upload",
+        "route_path": "/files/upload",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 318,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, apiMw.upload.single('file'), http(api.files.upload)"
+      },
+      "audit_entry": "POST /ghost/api/admin/files/upload -> ghost/core/core/server/web/api/endpoints/admin/routes.js:318",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /ghost/api/admin/files/upload\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 318\n- Handler summary: mw.authAdminApi, apiMw.upload.single('file'), http(api.files.upload)",
+      "report_file": "audit-artifacts/url-audits/0050-post-ghost_api_admin_files_upload.md"
+    },
+    {
+      "id": "route-0052",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "POST",
+        "path": "/ghost/api/admin/images/upload",
+        "route_path": "/images/upload",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 296,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, apiMw.upload.single('file'), apiMw.upload.validation({type: 'images'}), http(api.images.upload)"
+      },
+      "audit_entry": "POST /ghost/api/admin/images/upload -> ghost/core/core/server/web/api/endpoints/admin/routes.js:296",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /ghost/api/admin/images/upload\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 296\n- Handler summary: mw.authAdminApi, apiMw.upload.single('file'), apiMw.upload.validation({type: 'images'}), http(api.images.upload)",
+      "report_file": "audit-artifacts/url-audits/0052-post-ghost_api_admin_images_upload.md"
+    },
+    {
+      "id": "route-0072",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "PUT",
+        "path": "/ghost/api/admin/media/thumbnail/upload",
+        "route_path": "/media/thumbnail/upload",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 310,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, apiMw.upload.single('file'), apiMw.upload.validation({type: 'images'}), http(api.media.uploadThumbnail)"
+      },
+      "audit_entry": "PUT /ghost/api/admin/media/thumbnail/upload -> ghost/core/core/server/web/api/endpoints/admin/routes.js:310",
+      "suggested_prompt": "请审计这个接口：\n- Method: PUT\n- URL: /ghost/api/admin/media/thumbnail/upload\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 310\n- Handler summary: mw.authAdminApi, apiMw.upload.single('file'), apiMw.upload.validation({type: 'images'}), http(api.media.uploadThumbnail)",
+      "report_file": "audit-artifacts/url-audits/0072-put-ghost_api_admin_media_thumbnail_upload.md"
+    },
+    {
+      "id": "route-0073",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "POST",
+        "path": "/ghost/api/admin/media/upload",
+        "route_path": "/media/upload",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 304,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, apiMw.upload.media('file', 'thumbnail'), apiMw.upload.mediaValidation({type: 'media'}), http(api.media.upload)"
+      },
+      "audit_entry": "POST /ghost/api/admin/media/upload -> ghost/core/core/server/web/api/endpoints/admin/routes.js:304",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /ghost/api/admin/media/upload\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 304\n- Handler summary: mw.authAdminApi, apiMw.upload.media('file', 'thumbnail'), apiMw.upload.mediaValidation({type: 'media'}), http(api.media.upload)",
+      "report_file": "audit-artifacts/url-audits/0073-post-ghost_api_admin_media_upload.md"
+    },
+    {
+      "id": "route-0092",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/members/upload",
+        "route_path": "/members/upload",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 136,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.members.exportCSV)"
+      },
+      "audit_entry": "GET /ghost/api/admin/members/upload -> ghost/core/core/server/web/api/endpoints/admin/routes.js:136",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/members/upload\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 136\n- Handler summary: mw.authAdminApi, http(api.members.exportCSV)",
+      "report_file": "audit-artifacts/url-audits/0092-get-ghost_api_admin_members_upload.md"
+    },
+    {
+      "id": "route-0093",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "POST",
+        "path": "/ghost/api/admin/members/upload",
+        "route_path": "/members/upload",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 137,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, apiMw.upload.single('membersfile'), apiMw.upload.validation({type: 'members'}), http(api.members.importCSV)"
+      },
+      "audit_entry": "POST /ghost/api/admin/members/upload -> ghost/core/core/server/web/api/endpoints/admin/routes.js:137",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /ghost/api/admin/members/upload\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 137\n- Handler summary: mw.authAdminApi, apiMw.upload.single('membersfile'), apiMw.upload.validation({type: 'members'}), http(api.members.importCSV)",
+      "report_file": "audit-artifacts/url-audits/0093-post-ghost_api_admin_members_upload.md"
+    },
+    {
+      "id": "route-0134",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "POST",
+        "path": "/ghost/api/admin/redirects/upload",
+        "route_path": "/redirects/upload",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 332,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, apiMw.upload.single('redirects'), apiMw.upload.validation({type: 'redirects'}), http(api.redirects.upload)"
+      },
+      "audit_entry": "POST /ghost/api/admin/redirects/upload -> ghost/core/core/server/web/api/endpoints/admin/routes.js:332",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /ghost/api/admin/redirects/upload\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 332\n- Handler summary: mw.authAdminApi, apiMw.upload.single('redirects'), apiMw.upload.validation({type: 'redirects'}), http(api.redirects.upload)",
+      "report_file": "audit-artifacts/url-audits/0134-post-ghost_api_admin_redirects_upload.md"
+    },
+    {
+      "id": "route-0147",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/settings/routes/yaml",
+        "route_path": "/settings/routes/yaml",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 79,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.settings.download)"
+      },
+      "audit_entry": "GET /ghost/api/admin/settings/routes/yaml -> ghost/core/core/server/web/api/endpoints/admin/routes.js:79",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/settings/routes/yaml\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 79\n- Handler summary: mw.authAdminApi, http(api.settings.download)",
+      "report_file": "audit-artifacts/url-audits/0147-get-ghost_api_admin_settings_routes_yaml.md"
+    },
+    {
+      "id": "route-0148",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "POST",
+        "path": "/ghost/api/admin/settings/routes/yaml",
+        "route_path": "/settings/routes/yaml",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 80,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, apiMw.upload.single('routes'), apiMw.upload.validation({type: 'routes'}), http(api.settings.upload)"
+      },
+      "audit_entry": "POST /ghost/api/admin/settings/routes/yaml -> ghost/core/core/server/web/api/endpoints/admin/routes.js:80",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /ghost/api/admin/settings/routes/yaml\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 80\n- Handler summary: mw.authAdminApi, apiMw.upload.single('routes'), apiMw.upload.validation({type: 'routes'}), http(api.settings.upload)",
+      "report_file": "audit-artifacts/url-audits/0148-post-ghost_api_admin_settings_routes_yaml.md"
+    },
+    {
+      "id": "route-0183",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/themes",
+        "route_path": "/themes/",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 203,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.themes.browse)"
+      },
+      "audit_entry": "GET /ghost/api/admin/themes -> ghost/core/core/server/web/api/endpoints/admin/routes.js:203",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/themes\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 203\n- Handler summary: mw.authAdminApi, http(api.themes.browse)",
+      "report_file": "audit-artifacts/url-audits/0183-get-ghost_api_admin_themes.md"
+    },
+    {
+      "id": "route-0184",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "DELETE",
+        "path": "/ghost/api/admin/themes/:name",
+        "route_path": "/themes/:name",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 229,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.themes.destroy)"
+      },
+      "audit_entry": "DELETE /ghost/api/admin/themes/:name -> ghost/core/core/server/web/api/endpoints/admin/routes.js:229",
+      "suggested_prompt": "请审计这个接口：\n- Method: DELETE\n- URL: /ghost/api/admin/themes/:name\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 229\n- Handler summary: mw.authAdminApi, http(api.themes.destroy)",
+      "report_file": "audit-artifacts/url-audits/0184-delete-ghost_api_admin_themes_name.md"
+    },
+    {
+      "id": "route-0185",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "PUT",
+        "path": "/ghost/api/admin/themes/:name/activate",
+        "route_path": "/themes/:name/activate",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 224,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.themes.activate)"
+      },
+      "audit_entry": "PUT /ghost/api/admin/themes/:name/activate -> ghost/core/core/server/web/api/endpoints/admin/routes.js:224",
+      "suggested_prompt": "请审计这个接口：\n- Method: PUT\n- URL: /ghost/api/admin/themes/:name/activate\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 224\n- Handler summary: mw.authAdminApi, http(api.themes.activate)",
+      "report_file": "audit-artifacts/url-audits/0185-put-ghost_api_admin_themes_name_activate.md"
+    },
+    {
+      "id": "route-0186",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/themes/:name/download",
+        "route_path": "/themes/:name/download",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 205,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.themes.download)"
+      },
+      "audit_entry": "GET /ghost/api/admin/themes/:name/download -> ghost/core/core/server/web/api/endpoints/admin/routes.js:205",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/themes/:name/download\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 205\n- Handler summary: mw.authAdminApi, http(api.themes.download)",
+      "report_file": "audit-artifacts/url-audits/0186-get-ghost_api_admin_themes_name_download.md"
+    },
+    {
+      "id": "route-0187",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "GET",
+        "path": "/ghost/api/admin/themes/active",
+        "route_path": "/themes/active",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 210,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.themes.readActive)"
+      },
+      "audit_entry": "GET /ghost/api/admin/themes/active -> ghost/core/core/server/web/api/endpoints/admin/routes.js:210",
+      "suggested_prompt": "请审计这个接口：\n- Method: GET\n- URL: /ghost/api/admin/themes/active\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 210\n- Handler summary: mw.authAdminApi, http(api.themes.readActive)",
+      "report_file": "audit-artifacts/url-audits/0187-get-ghost_api_admin_themes_active.md"
+    },
+    {
+      "id": "route-0188",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "POST",
+        "path": "/ghost/api/admin/themes/install",
+        "route_path": "/themes/install",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 222,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, http(api.themes.install)"
+      },
+      "audit_entry": "POST /ghost/api/admin/themes/install -> ghost/core/core/server/web/api/endpoints/admin/routes.js:222",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /ghost/api/admin/themes/install\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 222\n- Handler summary: mw.authAdminApi, http(api.themes.install)",
+      "report_file": "audit-artifacts/url-audits/0188-post-ghost_api_admin_themes_install.md"
+    },
+    {
+      "id": "route-0189",
+      "status": "pending",
+      "route": {
+        "group": "admin_api",
+        "category": "api",
+        "method": "POST",
+        "path": "/ghost/api/admin/themes/upload",
+        "route_path": "/themes/upload",
+        "file": "ghost/core/core/server/web/api/endpoints/admin/routes.js",
+        "line": 215,
+        "router_var": "router",
+        "handler_summary": "mw.authAdminApi, apiMw.upload.single('file'), apiMw.upload.validation({type: 'themes'}), http(api.themes.upload)"
+      },
+      "audit_entry": "POST /ghost/api/admin/themes/upload -> ghost/core/core/server/web/api/endpoints/admin/routes.js:215",
+      "suggested_prompt": "请审计这个接口：\n- Method: POST\n- URL: /ghost/api/admin/themes/upload\n- File: ghost/core/core/server/web/api/endpoints/admin/routes.js\n- Line: 215\n- Handler summary: mw.authAdminApi, apiMw.upload.single('file'), apiMw.upload.validation({type: 'themes'}), http(api.themes.upload)",
+      "report_file": "audit-artifacts/url-audits/0189-post-ghost_api_admin_themes_upload.md"
+    }
+  ]
+}
